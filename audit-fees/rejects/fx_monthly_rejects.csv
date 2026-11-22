@@ -1,0 +1,2 @@
+period_start,period_end,currency,avg_lcu_per_usd,eop_lcu_per_usd,rate_source,source_id,source_file,loaded_at,reject_reason
+2027-03-01,2027-03-31,ZWG,25.47073181818182,25.320900000000023,IMF ER ZWE.USD_XDC PA_RT/EOP_RT (inverted),D5,D5_imf_er_monthly.csv,2026-11-19T20:24:31+00:00,period_after_data_vintage

@@ -1,0 +1,91 @@
+table coverage
+	lineageTag: 6b90b876-364e-5188-1045-b4ec201520d7
+
+	column ticker
+		dataType: string
+		lineageTag: 49048501-5662-87d3-949a-242986f78f5a
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column company
+		dataType: string
+		lineageTag: 0ce4bf7f-619a-2544-1885-93098395de51
+		summarizeBy: none
+		sourceColumn: company
+
+		annotation SummarizationSetBy = User
+
+	column exchange
+		dataType: string
+		lineageTag: 7eafe090-d732-e5eb-9ac3-b58e0f1cc9f2
+		summarizeBy: none
+		sourceColumn: exchange
+
+		annotation SummarizationSetBy = User
+
+	column fy
+		dataType: int64
+		formatString: 0
+		lineageTag: 54523eeb-ca88-a23b-dce7-41818130ba32
+		summarizeBy: none
+		sourceColumn: fy
+
+		annotation SummarizationSetBy = User
+
+	column panel_status
+		dataType: string
+		lineageTag: 1e25fe57-6216-9c76-371e-a4a8b545be3e
+		summarizeBy: none
+		sourceColumn: panel_status
+
+		annotation SummarizationSetBy = User
+
+	column fy_end
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 25eb5e9e-6a50-ecdb-553d-531a08c037fb
+		summarizeBy: none
+		sourceColumn: fy_end
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column auditor_firm
+		dataType: string
+		lineageTag: 22bc1940-4824-453b-ad28-4b1d7544eb54
+		summarizeBy: none
+		sourceColumn: auditor_firm
+
+		annotation SummarizationSetBy = User
+
+	column extraction_confidence
+		dataType: string
+		lineageTag: 1b8bfffc-94de-b1bf-0a8e-f1ad91bde715
+		summarizeBy: none
+		sourceColumn: extraction_confidence
+
+		annotation SummarizationSetBy = User
+
+	column status_label
+		dataType: string
+		lineageTag: 597dfa81-54e6-121c-0360-9ff4c82f41dc
+		summarizeBy: none
+		sourceColumn: status_label
+
+		annotation SummarizationSetBy = User
+
+	partition coverage = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "coverage.csv"),[Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"ticker", type text}, {"company", type text}, {"exchange", type text}, {"fy", Int64.Type}, {"panel_status", type text}, {"fy_end", type date}, {"auditor_firm", type text}, {"extraction_confidence", type text}, {"status_label", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

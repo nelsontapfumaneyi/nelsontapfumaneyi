@@ -1,0 +1,137 @@
+table drivers
+	lineageTag: ad99e4c5-c3a6-4dae-3754-7c5846c8199b
+
+	column row_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 466289e7-d670-f6b3-4c99-67d63a6775c2
+		summarizeBy: none
+		sourceColumn: row_id
+
+		annotation SummarizationSetBy = User
+
+	column question_id
+		dataType: string
+		lineageTag: a3a98790-0086-acc7-759e-96e70564b016
+		summarizeBy: none
+		sourceColumn: question_id
+
+		annotation SummarizationSetBy = User
+
+	column model
+		dataType: string
+		lineageTag: 809b2083-4495-9b4a-962b-dd2923317d5d
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = User
+
+	column feature
+		dataType: string
+		lineageTag: dcc86cc3-e7e8-a10d-e4f1-8a162f99207c
+		summarizeBy: none
+		sourceColumn: feature
+
+		annotation SummarizationSetBy = User
+
+	column coef
+		dataType: double
+		formatString: 0.0000
+		lineageTag: d582cddc-352b-793b-b2ad-743a4bc3fd7a
+		summarizeBy: none
+		sourceColumn: coef
+
+		annotation SummarizationSetBy = User
+
+	column ci_low
+		dataType: double
+		formatString: 0.0000
+		lineageTag: c67cd176-90ac-888b-f16c-1314e0e17d01
+		summarizeBy: none
+		sourceColumn: ci_low
+
+		annotation SummarizationSetBy = User
+
+	column ci_high
+		dataType: double
+		formatString: 0.0000
+		lineageTag: a2c22723-b280-1257-9e95-c76978c08015
+		summarizeBy: none
+		sourceColumn: ci_high
+
+		annotation SummarizationSetBy = User
+
+	column p_value
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 138d4c8e-c4a8-0a98-ece8-d0465cab1fd8
+		summarizeBy: none
+		sourceColumn: p_value
+
+		annotation SummarizationSetBy = User
+
+	column ci_low_cluster
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 6aa1f1cb-73ce-e8ba-643f-a81819b62a1b
+		summarizeBy: none
+		sourceColumn: ci_low_cluster
+
+		annotation SummarizationSetBy = User
+
+	column ci_high_cluster
+		dataType: double
+		formatString: 0.0000
+		lineageTag: e65867e5-f556-26dd-46c6-31ff693111e8
+		summarizeBy: none
+		sourceColumn: ci_high_cluster
+
+		annotation SummarizationSetBy = User
+
+	column p_value_cluster
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 3fbc7e67-a8c7-96ba-2adb-ba04176f446c
+		summarizeBy: none
+		sourceColumn: p_value_cluster
+
+		annotation SummarizationSetBy = User
+
+	column vif
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5858ef01-09bf-a2da-3818-126baa94ac79
+		summarizeBy: none
+		sourceColumn: vif
+
+		annotation SummarizationSetBy = User
+
+	column n
+		dataType: int64
+		formatString: 0
+		lineageTag: 26e8f33f-d7e0-2a28-5836-d2eaae4be086
+		summarizeBy: none
+		sourceColumn: n
+
+		annotation SummarizationSetBy = User
+
+	column feature_label
+		dataType: string
+		lineageTag: 4bfa2e22-5395-3817-8061-fd131a50093d
+		summarizeBy: none
+		sourceColumn: feature_label
+
+		annotation SummarizationSetBy = User
+
+	partition drivers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "drivers.csv"),[Delimiter=",", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"row_id", Int64.Type}, {"question_id", type text}, {"model", type text}, {"feature", type text}, {"coef", type number}, {"ci_low", type number}, {"ci_high", type number}, {"p_value", type number}, {"ci_low_cluster", type number}, {"ci_high_cluster", type number}, {"p_value_cluster", type number}, {"vif", type number}, {"n", Int64.Type}, {"feature_label", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

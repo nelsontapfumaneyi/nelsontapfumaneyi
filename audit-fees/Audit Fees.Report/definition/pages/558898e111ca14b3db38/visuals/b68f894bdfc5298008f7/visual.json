@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "b68f894bdfc5298008f7",
+  "position": {
+    "x": 20,
+    "y": 686,
+    "z": 30,
+    "height": 28,
+    "width": 1240,
+    "tabOrder": 30
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Source: result_findings.csv, result_fee_summary.csv, mart.v_panel_coverage. Data as of 2026-11-19. Amounts in US$; real = 2025 US$ (US CPI).",
+                    "textStyle": {
+                      "fontSize": "9pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

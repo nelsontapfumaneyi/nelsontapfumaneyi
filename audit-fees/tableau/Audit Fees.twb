@@ -1,0 +1,3055 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<workbook original-version='18.1' source-build='2026.3.0' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+<preferences>
+<preference name='ui.encoding.shelf.height' value='24' />
+<preference name='ui.shelf.height' value='26' />
+</preferences>
+<datasources>
+<datasource caption='findings' inline='true' name='federated.findings' version='18.1'>
+<connection class='federated'>
+<named-connections>
+<named-connection caption='findings' name='textscan.findings'>
+<connection class='textscan' directory="C:/path/to/audit-fees/data" filename='findings.csv' password='' server='' />
+</named-connection>
+</named-connections>
+<relation connection='textscan.findings' name='findings.csv' table='[findings#csv]' type='table'>
+<columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+<column datatype='integer' name="row_id" ordinal='0' />
+<column datatype='string' name="question_id" ordinal='1' />
+<column datatype='string' name="finding" ordinal='2' />
+<column datatype='real' name="number" ordinal='3' />
+<column datatype='string' name="unit" ordinal='4' />
+<column datatype='string' name="confidence" ordinal='5' />
+<column datatype='string' name="limits" ordinal='6' />
+</columns>
+</relation>
+<metadata-records>
+<metadata-record class='capability'>
+<remote-name />
+<remote-type>0</remote-type>
+<parent-name>[findings.csv]</parent-name>
+<remote-alias />
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+<attributes>
+<attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+<attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+<attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+<attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+</attributes>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>row_id</remote-name>
+<remote-type>20</remote-type>
+<local-name>[row_id]</local-name>
+<parent-name>[findings.csv]</parent-name>
+<remote-alias>row_id</remote-alias>
+<ordinal>0</ordinal>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>question_id</remote-name>
+<remote-type>129</remote-type>
+<local-name>[question_id]</local-name>
+<parent-name>[findings.csv]</parent-name>
+<remote-alias>question_id</remote-alias>
+<ordinal>1</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>finding</remote-name>
+<remote-type>129</remote-type>
+<local-name>[finding]</local-name>
+<parent-name>[findings.csv]</parent-name>
+<remote-alias>finding</remote-alias>
+<ordinal>2</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>number</remote-name>
+<remote-type>5</remote-type>
+<local-name>[number]</local-name>
+<parent-name>[findings.csv]</parent-name>
+<remote-alias>number</remote-alias>
+<ordinal>3</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>unit</remote-name>
+<remote-type>129</remote-type>
+<local-name>[unit]</local-name>
+<parent-name>[findings.csv]</parent-name>
+<remote-alias>unit</remote-alias>
+<ordinal>4</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>confidence</remote-name>
+<remote-type>129</remote-type>
+<local-name>[confidence]</local-name>
+<parent-name>[findings.csv]</parent-name>
+<remote-alias>confidence</remote-alias>
+<ordinal>5</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>limits</remote-name>
+<remote-type>129</remote-type>
+<local-name>[limits]</local-name>
+<parent-name>[findings.csv]</parent-name>
+<remote-alias>limits</remote-alias>
+<ordinal>6</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+<aliases enabled='yes' />
+<column caption="Row" datatype='integer' name="[row_id]" role='dimension' type='ordinal' />
+<column caption="Question" datatype='string' name="[question_id]" role='dimension' type='nominal' />
+<column caption="Finding" datatype='string' name="[finding]" role='dimension' type='nominal' />
+<column caption="Value" default-format="n#,##0.000;-#,##0.000" datatype='real' name="[number]" role='measure' type='quantitative' />
+<column datatype='string' name="[unit]" role='dimension' type='nominal' />
+<column datatype='string' name="[confidence]" role='dimension' type='nominal' />
+<column datatype='string' name="[limits]" role='dimension' type='nominal' />
+<extract count='-1' enabled='true' units='records'>
+<connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname="C:/path/to/audit-fees/tableau/findings.hyper" default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 11:02:19 PM' username='tableau_internal_user'>
+<relation name='Extract' table='[Extract].[Extract]' type='table' />
+<refresh>
+<refresh-event add-from-file-path='findings' increment-value='%null%' refresh-type='create' rows-inserted='17' timestamp-start='2026-11-21 23:02:19.000' />
+</refresh>
+<metadata-records>
+<metadata-record class='column'>
+<remote-name>row_id</remote-name>
+<remote-type>20</remote-type>
+<local-name>[row_id]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>row_id</remote-alias>
+<ordinal>0</ordinal>
+<family>findings.csv</family>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>17</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>question_id</remote-name>
+<remote-type>129</remote-type>
+<local-name>[question_id]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>question_id</remote-alias>
+<ordinal>1</ordinal>
+<family>findings.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>4</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>finding</remote-name>
+<remote-type>129</remote-type>
+<local-name>[finding]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>finding</remote-alias>
+<ordinal>2</ordinal>
+<family>findings.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>17</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>number</remote-name>
+<remote-type>5</remote-type>
+<local-name>[number]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>number</remote-alias>
+<ordinal>3</ordinal>
+<family>findings.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>17</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>unit</remote-name>
+<remote-type>129</remote-type>
+<local-name>[unit]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>unit</remote-alias>
+<ordinal>4</ordinal>
+<family>findings.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>8</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>confidence</remote-name>
+<remote-type>129</remote-type>
+<local-name>[confidence]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>confidence</remote-alias>
+<ordinal>5</ordinal>
+<family>findings.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>17</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>limits</remote-name>
+<remote-type>129</remote-type>
+<local-name>[limits]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>limits</remote-alias>
+<ordinal>6</ordinal>
+<family>findings.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>12</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+</extract>
+</datasource>
+<datasource caption='fee_panel' inline='true' name='federated.fee_panel' version='18.1'>
+<connection class='federated'>
+<named-connections>
+<named-connection caption='fee_panel' name='textscan.fee_panel'>
+<connection class='textscan' directory="C:/path/to/audit-fees/data" filename='fee_panel.csv' password='' server='' />
+</named-connection>
+</named-connections>
+<relation connection='textscan.fee_panel' name='fee_panel.csv' table='[fee_panel#csv]' type='table'>
+<columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+<column datatype='string' name="ticker" ordinal='0' />
+<column datatype='string' name="company" ordinal='1' />
+<column datatype='string' name="exchange" ordinal='2' />
+<column datatype='integer' name="fy" ordinal='3' />
+<column datatype='date' name="fy_end" ordinal='4' />
+<column datatype='string' name="auditor_label" ordinal='5' />
+<column datatype='string' name="auditor_group" ordinal='6' />
+<column datatype='string' name="auditor_network" ordinal='7' />
+<column datatype='boolean' name="is_big4" ordinal='8' />
+<column datatype='string' name="opinion_label" ordinal='9' />
+<column datatype='boolean' name="opinion_modified" ordinal='10' />
+<column datatype='boolean' name="ias29_applied" ordinal='11' />
+<column datatype='boolean' name="loss_flag" ordinal='12' />
+<column datatype='real' name="audit_lag_days" ordinal='13' />
+<column datatype='real' name="audit_fee" ordinal='14' />
+<column datatype='string' name="audit_fee_ccy" ordinal='15' />
+<column datatype='string' name="fee_basis" ordinal='16' />
+<column datatype='string' name="fee_conversion_rule" ordinal='17' />
+<column datatype='real' name="audit_fee_usd" ordinal='18' />
+<column datatype='real' name="audit_fee_usd_fy_avg" ordinal='19' />
+<column datatype='real' name="audit_fee_usd_closing" ordinal='20' />
+<column datatype='real' name="audit_fee_usd_real_2025" ordinal='21' />
+<column datatype='real' name="audit_fee_usd_closing_real_2025" ordinal='22' />
+<column datatype='real' name="total_assets_usd" ordinal='23' />
+<column datatype='string' name="total_assets_status" ordinal='24' />
+<column datatype='string' name="extraction_confidence" ordinal='25' />
+</columns>
+</relation>
+<metadata-records>
+<metadata-record class='capability'>
+<remote-name />
+<remote-type>0</remote-type>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias />
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+<attributes>
+<attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+<attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+<attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+<attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+</attributes>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ticker</remote-name>
+<remote-type>129</remote-type>
+<local-name>[ticker]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>ticker</remote-alias>
+<ordinal>0</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>company</remote-name>
+<remote-type>129</remote-type>
+<local-name>[company]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>company</remote-alias>
+<ordinal>1</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>exchange</remote-name>
+<remote-type>129</remote-type>
+<local-name>[exchange]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>exchange</remote-alias>
+<ordinal>2</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy</remote-name>
+<remote-type>20</remote-type>
+<local-name>[fy]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>fy</remote-alias>
+<ordinal>3</ordinal>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy_end</remote-name>
+<remote-type>133</remote-type>
+<local-name>[fy_end]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>fy_end</remote-alias>
+<ordinal>4</ordinal>
+<local-type>date</local-type>
+<aggregation>Year</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_label</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_label]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>auditor_label</remote-alias>
+<ordinal>5</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_group</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_group]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>auditor_group</remote-alias>
+<ordinal>6</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_network</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_network]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>auditor_network</remote-alias>
+<ordinal>7</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>is_big4</remote-name>
+<remote-type>11</remote-type>
+<local-name>[is_big4]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>is_big4</remote-alias>
+<ordinal>8</ordinal>
+<local-type>boolean</local-type>
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>opinion_label</remote-name>
+<remote-type>129</remote-type>
+<local-name>[opinion_label]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>opinion_label</remote-alias>
+<ordinal>9</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>opinion_modified</remote-name>
+<remote-type>11</remote-type>
+<local-name>[opinion_modified]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>opinion_modified</remote-alias>
+<ordinal>10</ordinal>
+<local-type>boolean</local-type>
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ias29_applied</remote-name>
+<remote-type>11</remote-type>
+<local-name>[ias29_applied]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>ias29_applied</remote-alias>
+<ordinal>11</ordinal>
+<local-type>boolean</local-type>
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>loss_flag</remote-name>
+<remote-type>11</remote-type>
+<local-name>[loss_flag]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>loss_flag</remote-alias>
+<ordinal>12</ordinal>
+<local-type>boolean</local-type>
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_lag_days</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_lag_days]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>audit_lag_days</remote-alias>
+<ordinal>13</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>audit_fee</remote-alias>
+<ordinal>14</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_ccy</remote-name>
+<remote-type>129</remote-type>
+<local-name>[audit_fee_ccy]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>audit_fee_ccy</remote-alias>
+<ordinal>15</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fee_basis</remote-name>
+<remote-type>129</remote-type>
+<local-name>[fee_basis]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>fee_basis</remote-alias>
+<ordinal>16</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fee_conversion_rule</remote-name>
+<remote-type>129</remote-type>
+<local-name>[fee_conversion_rule]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>fee_conversion_rule</remote-alias>
+<ordinal>17</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>audit_fee_usd</remote-alias>
+<ordinal>18</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd_fy_avg</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd_fy_avg]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>audit_fee_usd_fy_avg</remote-alias>
+<ordinal>19</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd_closing</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd_closing]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>audit_fee_usd_closing</remote-alias>
+<ordinal>20</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd_real_2025</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd_real_2025]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>audit_fee_usd_real_2025</remote-alias>
+<ordinal>21</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd_closing_real_2025</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd_closing_real_2025]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>audit_fee_usd_closing_real_2025</remote-alias>
+<ordinal>22</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>total_assets_usd</remote-name>
+<remote-type>5</remote-type>
+<local-name>[total_assets_usd]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>total_assets_usd</remote-alias>
+<ordinal>23</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>total_assets_status</remote-name>
+<remote-type>129</remote-type>
+<local-name>[total_assets_status]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>total_assets_status</remote-alias>
+<ordinal>24</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>extraction_confidence</remote-name>
+<remote-type>129</remote-type>
+<local-name>[extraction_confidence]</local-name>
+<parent-name>[fee_panel.csv]</parent-name>
+<remote-alias>extraction_confidence</remote-alias>
+<ordinal>25</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+<aliases enabled='yes' />
+<column caption="Ticker" datatype='string' name="[ticker]" role='dimension' type='nominal' />
+<column datatype='string' name="[company]" role='dimension' type='nominal' />
+<column datatype='string' name="[exchange]" role='dimension' type='nominal' />
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column datatype='date' name="[fy_end]" role='dimension' type='ordinal' />
+<column datatype='string' name="[auditor_label]" role='dimension' type='nominal' />
+<column caption="Auditor" datatype='string' name="[auditor_group]" role='dimension' type='nominal' />
+<column datatype='string' name="[auditor_network]" role='dimension' type='nominal' />
+<column datatype='boolean' name="[is_big4]" role='dimension' type='nominal' />
+<column datatype='string' name="[opinion_label]" role='dimension' type='nominal' />
+<column datatype='boolean' name="[opinion_modified]" role='dimension' type='nominal' />
+<column datatype='boolean' name="[ias29_applied]" role='dimension' type='nominal' />
+<column datatype='boolean' name="[loss_flag]" role='dimension' type='nominal' />
+<column datatype='real' name="[audit_lag_days]" role='measure' type='quantitative' />
+<column datatype='real' name="[audit_fee]" role='measure' type='quantitative' />
+<column datatype='string' name="[audit_fee_ccy]" role='dimension' type='nominal' />
+<column datatype='string' name="[fee_basis]" role='dimension' type='nominal' />
+<column datatype='string' name="[fee_conversion_rule]" role='dimension' type='nominal' />
+<column caption="Audit fee (US$)" default-format="n#,##0;-#,##0" datatype='real' name="[audit_fee_usd]" role='measure' type='quantitative' />
+<column datatype='real' name="[audit_fee_usd_fy_avg]" role='measure' type='quantitative' />
+<column datatype='real' name="[audit_fee_usd_closing]" role='measure' type='quantitative' />
+<column caption="Audit fee (real 2025 US$)" default-format="n#,##0;-#,##0" datatype='real' name="[audit_fee_usd_real_2025]" role='measure' type='quantitative' />
+<column datatype='real' name="[audit_fee_usd_closing_real_2025]" role='measure' type='quantitative' />
+<column caption="Total assets (US$)" default-format="n#,##0;-#,##0" datatype='real' name="[total_assets_usd]" role='measure' type='quantitative' />
+<column datatype='string' name="[total_assets_status]" role='dimension' type='nominal' />
+<column datatype='string' name="[extraction_confidence]" role='dimension' type='nominal' />
+<column caption="Fee per US$1m assets (nominal)" datatype='real' name='[Calculation_fee_per_1m]' role='measure' type='quantitative'><calculation class='tableau' formula='IF [total_assets_status] = "ok" THEN [audit_fee_usd] / ([total_assets_usd] / 1000000) END' /></column>
+<column-instance column='[auditor_group]' derivation='None' name='[none:auditor_group:nk]' pivot='key' type='nominal' />
+<extract count='-1' enabled='true' units='records'>
+<connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname="C:/path/to/audit-fees/tableau/fee_panel.hyper" default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 11:02:19 PM' username='tableau_internal_user'>
+<relation name='Extract' table='[Extract].[Extract]' type='table' />
+<refresh>
+<refresh-event add-from-file-path='fee_panel' increment-value='%null%' refresh-type='create' rows-inserted='189' timestamp-start='2026-11-21 23:02:19.000' />
+</refresh>
+<metadata-records>
+<metadata-record class='column'>
+<remote-name>ticker</remote-name>
+<remote-type>129</remote-type>
+<local-name>[ticker]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>ticker</remote-alias>
+<ordinal>0</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>45</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>company</remote-name>
+<remote-type>129</remote-type>
+<local-name>[company]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>company</remote-alias>
+<ordinal>1</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>45</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>exchange</remote-name>
+<remote-type>129</remote-type>
+<local-name>[exchange]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>exchange</remote-alias>
+<ordinal>2</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>2</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy</remote-name>
+<remote-type>20</remote-type>
+<local-name>[fy]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>fy</remote-alias>
+<ordinal>3</ordinal>
+<family>fee_panel.csv</family>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>5</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy_end</remote-name>
+<remote-type>133</remote-type>
+<local-name>[fy_end]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>fy_end</remote-alias>
+<ordinal>4</ordinal>
+<family>fee_panel.csv</family>
+<local-type>date</local-type>
+<aggregation>Year</aggregation>
+<approx-count>29</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_label</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_label]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>auditor_label</remote-alias>
+<ordinal>5</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>11</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_group</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_group]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>auditor_group</remote-alias>
+<ordinal>6</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>4</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_network</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_network]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>auditor_network</remote-alias>
+<ordinal>7</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>3</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>is_big4</remote-name>
+<remote-type>11</remote-type>
+<local-name>[is_big4]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>is_big4</remote-alias>
+<ordinal>8</ordinal>
+<family>fee_panel.csv</family>
+<local-type>boolean</local-type>
+<aggregation>Count</aggregation>
+<approx-count>3</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>opinion_label</remote-name>
+<remote-type>129</remote-type>
+<local-name>[opinion_label]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>opinion_label</remote-alias>
+<ordinal>9</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>4</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>opinion_modified</remote-name>
+<remote-type>11</remote-type>
+<local-name>[opinion_modified]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>opinion_modified</remote-alias>
+<ordinal>10</ordinal>
+<family>fee_panel.csv</family>
+<local-type>boolean</local-type>
+<aggregation>Count</aggregation>
+<approx-count>3</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ias29_applied</remote-name>
+<remote-type>11</remote-type>
+<local-name>[ias29_applied]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>ias29_applied</remote-alias>
+<ordinal>11</ordinal>
+<family>fee_panel.csv</family>
+<local-type>boolean</local-type>
+<aggregation>Count</aggregation>
+<approx-count>2</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>loss_flag</remote-name>
+<remote-type>11</remote-type>
+<local-name>[loss_flag]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>loss_flag</remote-alias>
+<ordinal>12</ordinal>
+<family>fee_panel.csv</family>
+<local-type>boolean</local-type>
+<aggregation>Count</aggregation>
+<approx-count>2</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_lag_days</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_lag_days]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>audit_lag_days</remote-alias>
+<ordinal>13</ordinal>
+<family>fee_panel.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>67</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>audit_fee</remote-alias>
+<ordinal>14</ordinal>
+<family>fee_panel.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>187</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_ccy</remote-name>
+<remote-type>129</remote-type>
+<local-name>[audit_fee_ccy]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>audit_fee_ccy</remote-alias>
+<ordinal>15</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>3</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fee_basis</remote-name>
+<remote-type>129</remote-type>
+<local-name>[fee_basis]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>fee_basis</remote-alias>
+<ordinal>16</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>3</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fee_conversion_rule</remote-name>
+<remote-type>129</remote-type>
+<local-name>[fee_conversion_rule]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>fee_conversion_rule</remote-alias>
+<ordinal>17</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>3</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>audit_fee_usd</remote-alias>
+<ordinal>18</ordinal>
+<family>fee_panel.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>187</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd_fy_avg</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd_fy_avg]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>audit_fee_usd_fy_avg</remote-alias>
+<ordinal>19</ordinal>
+<family>fee_panel.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>187</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd_closing</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd_closing]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>audit_fee_usd_closing</remote-alias>
+<ordinal>20</ordinal>
+<family>fee_panel.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>187</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd_real_2025</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd_real_2025]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>audit_fee_usd_real_2025</remote-alias>
+<ordinal>21</ordinal>
+<family>fee_panel.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>189</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>audit_fee_usd_closing_real_2025</remote-name>
+<remote-type>5</remote-type>
+<local-name>[audit_fee_usd_closing_real_2025]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>audit_fee_usd_closing_real_2025</remote-alias>
+<ordinal>22</ordinal>
+<family>fee_panel.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>189</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>total_assets_usd</remote-name>
+<remote-type>5</remote-type>
+<local-name>[total_assets_usd]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>total_assets_usd</remote-alias>
+<ordinal>23</ordinal>
+<family>fee_panel.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>167</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>total_assets_status</remote-name>
+<remote-type>129</remote-type>
+<local-name>[total_assets_status]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>total_assets_status</remote-alias>
+<ordinal>24</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>4</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>extraction_confidence</remote-name>
+<remote-type>129</remote-type>
+<local-name>[extraction_confidence]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>extraction_confidence</remote-alias>
+<ordinal>25</ordinal>
+<family>fee_panel.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>2</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+</extract>
+<style>
+<style-rule element='mark'>
+<encoding attr='color' field='[none:auditor_group:nk]' type='palette'>
+<map to='#1f6fb2'><bucket>"Big 4"</bucket></map>
+<map to='#d9822b'><bucket>"Axcentium"</bucket></map>
+<map to='#8c8c8c'><bucket>"Other firm"</bucket></map>
+<map to='#c9c9c9'><bucket>"Not identified"</bucket></map>
+</encoding>
+</style-rule>
+</style>
+</datasource>
+<datasource caption='fee_summary' inline='true' name='federated.fee_summary' version='18.1'>
+<connection class='federated'>
+<named-connections>
+<named-connection caption='fee_summary' name='textscan.fee_summary'>
+<connection class='textscan' directory="C:/path/to/audit-fees/data" filename='fee_summary.csv' password='' server='' />
+</named-connection>
+</named-connections>
+<relation connection='textscan.fee_summary' name='fee_summary.csv' table='[fee_summary#csv]' type='table'>
+<columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+<column datatype='string' name="question_id" ordinal='0' />
+<column datatype='integer' name="fy" ordinal='1' />
+<column datatype='integer' name="n_fees" ordinal='2' />
+<column datatype='real' name="total_fee_usd" ordinal='3' />
+<column datatype='real' name="total_fee_usd_real_2025" ordinal='4' />
+<column datatype='real' name="median_fee_usd_real_2025" ordinal='5' />
+<column datatype='real' name="median_fee_per_usd1m_assets" ordinal='6' />
+</columns>
+</relation>
+<metadata-records>
+<metadata-record class='capability'>
+<remote-name />
+<remote-type>0</remote-type>
+<parent-name>[fee_summary.csv]</parent-name>
+<remote-alias />
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+<attributes>
+<attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+<attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+<attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+<attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+</attributes>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>question_id</remote-name>
+<remote-type>129</remote-type>
+<local-name>[question_id]</local-name>
+<parent-name>[fee_summary.csv]</parent-name>
+<remote-alias>question_id</remote-alias>
+<ordinal>0</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy</remote-name>
+<remote-type>20</remote-type>
+<local-name>[fy]</local-name>
+<parent-name>[fee_summary.csv]</parent-name>
+<remote-alias>fy</remote-alias>
+<ordinal>1</ordinal>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>n_fees</remote-name>
+<remote-type>20</remote-type>
+<local-name>[n_fees]</local-name>
+<parent-name>[fee_summary.csv]</parent-name>
+<remote-alias>n_fees</remote-alias>
+<ordinal>2</ordinal>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>total_fee_usd</remote-name>
+<remote-type>5</remote-type>
+<local-name>[total_fee_usd]</local-name>
+<parent-name>[fee_summary.csv]</parent-name>
+<remote-alias>total_fee_usd</remote-alias>
+<ordinal>3</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>total_fee_usd_real_2025</remote-name>
+<remote-type>5</remote-type>
+<local-name>[total_fee_usd_real_2025]</local-name>
+<parent-name>[fee_summary.csv]</parent-name>
+<remote-alias>total_fee_usd_real_2025</remote-alias>
+<ordinal>4</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>median_fee_usd_real_2025</remote-name>
+<remote-type>5</remote-type>
+<local-name>[median_fee_usd_real_2025]</local-name>
+<parent-name>[fee_summary.csv]</parent-name>
+<remote-alias>median_fee_usd_real_2025</remote-alias>
+<ordinal>5</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>median_fee_per_usd1m_assets</remote-name>
+<remote-type>5</remote-type>
+<local-name>[median_fee_per_usd1m_assets]</local-name>
+<parent-name>[fee_summary.csv]</parent-name>
+<remote-alias>median_fee_per_usd1m_assets</remote-alias>
+<ordinal>6</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+</metadata-records>
+</connection>
+<aliases enabled='yes' />
+<column datatype='string' name="[question_id]" role='dimension' type='nominal' />
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column datatype='integer' name="[n_fees]" role='measure' type='quantitative' />
+<column datatype='real' name="[total_fee_usd]" role='measure' type='quantitative' />
+<column caption="Total disclosed fees (real 2025 US$)" default-format="n#,##0;-#,##0" datatype='real' name="[total_fee_usd_real_2025]" role='measure' type='quantitative' />
+<column caption="Median fee (real 2025 US$)" default-format="n#,##0;-#,##0" datatype='real' name="[median_fee_usd_real_2025]" role='measure' type='quantitative' />
+<column caption="Median fee per US$1m of assets (US$)" default-format="n#,##0;-#,##0" datatype='real' name="[median_fee_per_usd1m_assets]" role='measure' type='quantitative' />
+<extract count='-1' enabled='true' units='records'>
+<connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname="C:/path/to/audit-fees/tableau/fee_summary.hyper" default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 11:02:20 PM' username='tableau_internal_user'>
+<relation name='Extract' table='[Extract].[Extract]' type='table' />
+<refresh>
+<refresh-event add-from-file-path='fee_summary' increment-value='%null%' refresh-type='create' rows-inserted='5' timestamp-start='2026-11-21 23:02:20.000' />
+</refresh>
+<metadata-records>
+<metadata-record class='column'>
+<remote-name>question_id</remote-name>
+<remote-type>129</remote-type>
+<local-name>[question_id]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>question_id</remote-alias>
+<ordinal>0</ordinal>
+<family>fee_summary.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>1</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy</remote-name>
+<remote-type>20</remote-type>
+<local-name>[fy]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>fy</remote-alias>
+<ordinal>1</ordinal>
+<family>fee_summary.csv</family>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>5</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>n_fees</remote-name>
+<remote-type>20</remote-type>
+<local-name>[n_fees]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>n_fees</remote-alias>
+<ordinal>2</ordinal>
+<family>fee_summary.csv</family>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>5</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>total_fee_usd</remote-name>
+<remote-type>5</remote-type>
+<local-name>[total_fee_usd]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>total_fee_usd</remote-alias>
+<ordinal>3</ordinal>
+<family>fee_summary.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>5</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>total_fee_usd_real_2025</remote-name>
+<remote-type>5</remote-type>
+<local-name>[total_fee_usd_real_2025]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>total_fee_usd_real_2025</remote-alias>
+<ordinal>4</ordinal>
+<family>fee_summary.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>5</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>median_fee_usd_real_2025</remote-name>
+<remote-type>5</remote-type>
+<local-name>[median_fee_usd_real_2025]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>median_fee_usd_real_2025</remote-alias>
+<ordinal>5</ordinal>
+<family>fee_summary.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>5</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>median_fee_per_usd1m_assets</remote-name>
+<remote-type>5</remote-type>
+<local-name>[median_fee_per_usd1m_assets]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>median_fee_per_usd1m_assets</remote-alias>
+<ordinal>6</ordinal>
+<family>fee_summary.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>5</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+</metadata-records>
+</connection>
+</extract>
+</datasource>
+<datasource caption='drivers' inline='true' name='federated.drivers' version='18.1'>
+<connection class='federated'>
+<named-connections>
+<named-connection caption='drivers' name='textscan.drivers'>
+<connection class='textscan' directory="C:/path/to/audit-fees/data" filename='drivers.csv' password='' server='' />
+</named-connection>
+</named-connections>
+<relation connection='textscan.drivers' name='drivers.csv' table='[drivers#csv]' type='table'>
+<columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+<column datatype='integer' name="row_id" ordinal='0' />
+<column datatype='string' name="question_id" ordinal='1' />
+<column datatype='string' name="model" ordinal='2' />
+<column datatype='string' name="feature" ordinal='3' />
+<column datatype='real' name="coef" ordinal='4' />
+<column datatype='real' name="ci_low" ordinal='5' />
+<column datatype='real' name="ci_high" ordinal='6' />
+<column datatype='real' name="p_value" ordinal='7' />
+<column datatype='real' name="ci_low_cluster" ordinal='8' />
+<column datatype='real' name="ci_high_cluster" ordinal='9' />
+<column datatype='real' name="p_value_cluster" ordinal='10' />
+<column datatype='real' name="vif" ordinal='11' />
+<column datatype='integer' name="n" ordinal='12' />
+<column datatype='string' name="feature_label" ordinal='13' />
+</columns>
+</relation>
+<metadata-records>
+<metadata-record class='capability'>
+<remote-name />
+<remote-type>0</remote-type>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias />
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+<attributes>
+<attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+<attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+<attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+<attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+</attributes>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>row_id</remote-name>
+<remote-type>20</remote-type>
+<local-name>[row_id]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>row_id</remote-alias>
+<ordinal>0</ordinal>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>question_id</remote-name>
+<remote-type>129</remote-type>
+<local-name>[question_id]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>question_id</remote-alias>
+<ordinal>1</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>model</remote-name>
+<remote-type>129</remote-type>
+<local-name>[model]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>model</remote-alias>
+<ordinal>2</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>feature</remote-name>
+<remote-type>129</remote-type>
+<local-name>[feature]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>feature</remote-alias>
+<ordinal>3</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>coef</remote-name>
+<remote-type>5</remote-type>
+<local-name>[coef]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>coef</remote-alias>
+<ordinal>4</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ci_low</remote-name>
+<remote-type>5</remote-type>
+<local-name>[ci_low]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>ci_low</remote-alias>
+<ordinal>5</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ci_high</remote-name>
+<remote-type>5</remote-type>
+<local-name>[ci_high]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>ci_high</remote-alias>
+<ordinal>6</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>p_value</remote-name>
+<remote-type>5</remote-type>
+<local-name>[p_value]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>p_value</remote-alias>
+<ordinal>7</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ci_low_cluster</remote-name>
+<remote-type>5</remote-type>
+<local-name>[ci_low_cluster]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>ci_low_cluster</remote-alias>
+<ordinal>8</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ci_high_cluster</remote-name>
+<remote-type>5</remote-type>
+<local-name>[ci_high_cluster]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>ci_high_cluster</remote-alias>
+<ordinal>9</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>p_value_cluster</remote-name>
+<remote-type>5</remote-type>
+<local-name>[p_value_cluster]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>p_value_cluster</remote-alias>
+<ordinal>10</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>vif</remote-name>
+<remote-type>5</remote-type>
+<local-name>[vif]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>vif</remote-alias>
+<ordinal>11</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>n</remote-name>
+<remote-type>20</remote-type>
+<local-name>[n]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>n</remote-alias>
+<ordinal>12</ordinal>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>feature_label</remote-name>
+<remote-type>129</remote-type>
+<local-name>[feature_label]</local-name>
+<parent-name>[drivers.csv]</parent-name>
+<remote-alias>feature_label</remote-alias>
+<ordinal>13</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+<aliases enabled='yes' />
+<column datatype='integer' name="[row_id]" role='dimension' type='ordinal' />
+<column datatype='string' name="[question_id]" role='dimension' type='nominal' />
+<column caption="Model" datatype='string' name="[model]" role='dimension' type='nominal' />
+<column datatype='string' name="[feature]" role='dimension' type='nominal' />
+<column caption="Coefficient" default-format="n#,##0.000;-#,##0.000" datatype='real' name="[coef]" role='measure' type='quantitative' />
+<column datatype='real' name="[ci_low]" role='measure' type='quantitative' />
+<column datatype='real' name="[ci_high]" role='measure' type='quantitative' />
+<column datatype='real' name="[p_value]" role='measure' type='quantitative' />
+<column datatype='real' name="[ci_low_cluster]" role='measure' type='quantitative' />
+<column datatype='real' name="[ci_high_cluster]" role='measure' type='quantitative' />
+<column datatype='real' name="[p_value_cluster]" role='measure' type='quantitative' />
+<column datatype='real' name="[vif]" role='measure' type='quantitative' />
+<column datatype='integer' name="[n]" role='measure' type='quantitative' />
+<column caption="Feature" datatype='string' name="[feature_label]" role='dimension' type='nominal' />
+<column caption="Premium %" datatype='real' default-format="n#,##0.0;-#,##0.0" name='[Calculation_premium_pct]' role='measure' type='quantitative'><calculation class='tableau' formula="(EXP([coef]) - 1) * 100" /></column>
+<column caption="CI low % (clustered)" datatype='real' default-format="n#,##0.0;-#,##0.0" name='[Calculation_ci_low_pct]' role='measure' type='quantitative'><calculation class='tableau' formula="(EXP([ci_low_cluster]) - 1) * 100" /></column>
+<column caption="CI high % (clustered)" datatype='real' default-format="n#,##0.0;-#,##0.0" name='[Calculation_ci_high_pct]' role='measure' type='quantitative'><calculation class='tableau' formula="(EXP([ci_high_cluster]) - 1) * 100" /></column>
+<column-instance column='[feature_label]' derivation='None' name='[none:feature_label:nk]' pivot='key' type='nominal' />
+<extract count='-1' enabled='true' units='records'>
+<connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname="C:/path/to/audit-fees/tableau/drivers.hyper" default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 11:02:20 PM' username='tableau_internal_user'>
+<relation name='Extract' table='[Extract].[Extract]' type='table' />
+<refresh>
+<refresh-event add-from-file-path='drivers' increment-value='%null%' refresh-type='create' rows-inserted='73' timestamp-start='2026-11-21 23:02:20.000' />
+</refresh>
+<metadata-records>
+<metadata-record class='column'>
+<remote-name>row_id</remote-name>
+<remote-type>20</remote-type>
+<local-name>[row_id]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>row_id</remote-alias>
+<ordinal>0</ordinal>
+<family>drivers.csv</family>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>73</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>question_id</remote-name>
+<remote-type>129</remote-type>
+<local-name>[question_id]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>question_id</remote-alias>
+<ordinal>1</ordinal>
+<family>drivers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>3</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>model</remote-name>
+<remote-type>129</remote-type>
+<local-name>[model]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>model</remote-alias>
+<ordinal>2</ordinal>
+<family>drivers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>15</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>feature</remote-name>
+<remote-type>129</remote-type>
+<local-name>[feature]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>feature</remote-alias>
+<ordinal>3</ordinal>
+<family>drivers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>12</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>coef</remote-name>
+<remote-type>5</remote-type>
+<local-name>[coef]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>coef</remote-alias>
+<ordinal>4</ordinal>
+<family>drivers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>73</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ci_low</remote-name>
+<remote-type>5</remote-type>
+<local-name>[ci_low]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>ci_low</remote-alias>
+<ordinal>5</ordinal>
+<family>drivers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>73</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ci_high</remote-name>
+<remote-type>5</remote-type>
+<local-name>[ci_high]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>ci_high</remote-alias>
+<ordinal>6</ordinal>
+<family>drivers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>73</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>p_value</remote-name>
+<remote-type>5</remote-type>
+<local-name>[p_value]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>p_value</remote-alias>
+<ordinal>7</ordinal>
+<family>drivers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>63</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ci_low_cluster</remote-name>
+<remote-type>5</remote-type>
+<local-name>[ci_low_cluster]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>ci_low_cluster</remote-alias>
+<ordinal>8</ordinal>
+<family>drivers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>69</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ci_high_cluster</remote-name>
+<remote-type>5</remote-type>
+<local-name>[ci_high_cluster]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>ci_high_cluster</remote-alias>
+<ordinal>9</ordinal>
+<family>drivers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>69</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>p_value_cluster</remote-name>
+<remote-type>5</remote-type>
+<local-name>[p_value_cluster]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>p_value_cluster</remote-alias>
+<ordinal>10</ordinal>
+<family>drivers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>57</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>vif</remote-name>
+<remote-type>5</remote-type>
+<local-name>[vif]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>vif</remote-alias>
+<ordinal>11</ordinal>
+<family>drivers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>44</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>n</remote-name>
+<remote-type>20</remote-type>
+<local-name>[n]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>n</remote-alias>
+<ordinal>12</ordinal>
+<family>drivers.csv</family>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>9</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>feature_label</remote-name>
+<remote-type>129</remote-type>
+<local-name>[feature_label]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>feature_label</remote-alias>
+<ordinal>13</ordinal>
+<family>drivers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>12</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+</extract>
+<style>
+<style-rule element='mark'>
+<encoding attr='color' field='[none:feature_label:nk]' type='palette'>
+<map to='#1f6fb2'><bucket>"Big 4 auditor"</bucket></map>
+<map to='#8c8c8c'><bucket>"Modified opinion"</bucket></map>
+<map to='#8c8c8c'><bucket>"IAS 29 applied"</bucket></map>
+<map to='#8c8c8c'><bucket>"Loss year"</bucket></map>
+</encoding>
+</style-rule>
+</style>
+</datasource>
+<datasource caption='switchers' inline='true' name='federated.switchers' version='18.1'>
+<connection class='federated'>
+<named-connections>
+<named-connection caption='switchers' name='textscan.switchers'>
+<connection class='textscan' directory="C:/path/to/audit-fees/data" filename='switchers.csv' password='' server='' />
+</named-connection>
+</named-connections>
+<relation connection='textscan.switchers' name='switchers.csv' table='[switchers#csv]' type='table'>
+<columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+<column datatype='string' name="ticker" ordinal='0' />
+<column datatype='string' name="auditor_fy2023" ordinal='1' />
+<column datatype='string' name="auditor_fy2025" ordinal='2' />
+<column datatype='string' name="fee_ccy_fy2023" ordinal='3' />
+<column datatype='string' name="fee_ccy_fy2025" ordinal='4' />
+<column datatype='real' name="d_ln_fee" ordinal='5' />
+<column datatype='real' name="d_ln_fee_closing" ordinal='6' />
+<column datatype='integer' name="treated" ordinal='7' />
+<column datatype='string' name="group" ordinal='8' />
+</columns>
+</relation>
+<metadata-records>
+<metadata-record class='capability'>
+<remote-name />
+<remote-type>0</remote-type>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias />
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+<attributes>
+<attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+<attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+<attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+<attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+</attributes>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ticker</remote-name>
+<remote-type>129</remote-type>
+<local-name>[ticker]</local-name>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias>ticker</remote-alias>
+<ordinal>0</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_fy2023</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_fy2023]</local-name>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias>auditor_fy2023</remote-alias>
+<ordinal>1</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_fy2025</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_fy2025]</local-name>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias>auditor_fy2025</remote-alias>
+<ordinal>2</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fee_ccy_fy2023</remote-name>
+<remote-type>129</remote-type>
+<local-name>[fee_ccy_fy2023]</local-name>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias>fee_ccy_fy2023</remote-alias>
+<ordinal>3</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fee_ccy_fy2025</remote-name>
+<remote-type>129</remote-type>
+<local-name>[fee_ccy_fy2025]</local-name>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias>fee_ccy_fy2025</remote-alias>
+<ordinal>4</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>d_ln_fee</remote-name>
+<remote-type>5</remote-type>
+<local-name>[d_ln_fee]</local-name>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias>d_ln_fee</remote-alias>
+<ordinal>5</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>d_ln_fee_closing</remote-name>
+<remote-type>5</remote-type>
+<local-name>[d_ln_fee_closing]</local-name>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias>d_ln_fee_closing</remote-alias>
+<ordinal>6</ordinal>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>treated</remote-name>
+<remote-type>20</remote-type>
+<local-name>[treated]</local-name>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias>treated</remote-alias>
+<ordinal>7</ordinal>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>group</remote-name>
+<remote-type>129</remote-type>
+<local-name>[group]</local-name>
+<parent-name>[switchers.csv]</parent-name>
+<remote-alias>group</remote-alias>
+<ordinal>8</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+<aliases enabled='yes' />
+<column datatype='string' name="[ticker]" role='dimension' type='nominal' />
+<column datatype='string' name="[auditor_fy2023]" role='dimension' type='nominal' />
+<column datatype='string' name="[auditor_fy2025]" role='dimension' type='nominal' />
+<column datatype='string' name="[fee_ccy_fy2023]" role='dimension' type='nominal' />
+<column datatype='string' name="[fee_ccy_fy2025]" role='dimension' type='nominal' />
+<column datatype='real' name="[d_ln_fee]" role='measure' type='quantitative' />
+<column datatype='real' name="[d_ln_fee_closing]" role='measure' type='quantitative' />
+<column datatype='integer' name="[treated]" role='dimension' type='ordinal' />
+<column caption="Group" datatype='string' name="[group]" role='dimension' type='nominal' />
+<column caption="Mean fee change % (by rule)" datatype='real' default-format="n#,##0.0;-#,##0.0" name='[Calculation_change_rule]' role='measure' type='quantitative'><calculation class='tableau' formula="(EXP(AVG([d_ln_fee])) - 1) * 100" /></column>
+<column caption="Mean fee change % (closing rate)" datatype='real' default-format="n#,##0.0;-#,##0.0" name='[Calculation_change_closing]' role='measure' type='quantitative'><calculation class='tableau' formula="(EXP(AVG([d_ln_fee_closing])) - 1) * 100" /></column>
+<column-instance column='[group]' derivation='None' name='[none:group:nk]' pivot='key' type='nominal' />
+<extract count='-1' enabled='true' units='records'>
+<connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname="C:/path/to/audit-fees/tableau/switchers.hyper" default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 11:02:20 PM' username='tableau_internal_user'>
+<relation name='Extract' table='[Extract].[Extract]' type='table' />
+<refresh>
+<refresh-event add-from-file-path='switchers' increment-value='%null%' refresh-type='create' rows-inserted='35' timestamp-start='2026-11-21 23:02:20.000' />
+</refresh>
+<metadata-records>
+<metadata-record class='column'>
+<remote-name>ticker</remote-name>
+<remote-type>129</remote-type>
+<local-name>[ticker]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>ticker</remote-alias>
+<ordinal>0</ordinal>
+<family>switchers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>35</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_fy2023</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_fy2023]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>auditor_fy2023</remote-alias>
+<ordinal>1</ordinal>
+<family>switchers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>8</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_fy2025</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_fy2025]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>auditor_fy2025</remote-alias>
+<ordinal>2</ordinal>
+<family>switchers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>8</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fee_ccy_fy2023</remote-name>
+<remote-type>129</remote-type>
+<local-name>[fee_ccy_fy2023]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>fee_ccy_fy2023</remote-alias>
+<ordinal>3</ordinal>
+<family>switchers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>2</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fee_ccy_fy2025</remote-name>
+<remote-type>129</remote-type>
+<local-name>[fee_ccy_fy2025]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>fee_ccy_fy2025</remote-alias>
+<ordinal>4</ordinal>
+<family>switchers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>2</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>d_ln_fee</remote-name>
+<remote-type>5</remote-type>
+<local-name>[d_ln_fee]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>d_ln_fee</remote-alias>
+<ordinal>5</ordinal>
+<family>switchers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>35</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>d_ln_fee_closing</remote-name>
+<remote-type>5</remote-type>
+<local-name>[d_ln_fee_closing]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>d_ln_fee_closing</remote-alias>
+<ordinal>6</ordinal>
+<family>switchers.csv</family>
+<local-type>real</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>35</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>treated</remote-name>
+<remote-type>20</remote-type>
+<local-name>[treated]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>treated</remote-alias>
+<ordinal>7</ordinal>
+<family>switchers.csv</family>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>2</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>group</remote-name>
+<remote-type>129</remote-type>
+<local-name>[group]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>group</remote-alias>
+<ordinal>8</ordinal>
+<family>switchers.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>2</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+</extract>
+<style>
+<style-rule element='mark'>
+<encoding attr='color' field='[none:group:nk]' type='palette'>
+<map to='#d9822b'><bucket>"Forced to switch (Deloitte/PwC in FY2023)"</bucket></map>
+<map to='#1f6fb2'><bucket>"Other auditors"</bucket></map>
+</encoding>
+</style-rule>
+</style>
+</datasource>
+<datasource caption='coverage' inline='true' name='federated.coverage' version='18.1'>
+<connection class='federated'>
+<named-connections>
+<named-connection caption='coverage' name='textscan.coverage'>
+<connection class='textscan' directory="C:/path/to/audit-fees/data" filename='coverage.csv' password='' server='' />
+</named-connection>
+</named-connections>
+<relation connection='textscan.coverage' name='coverage.csv' table='[coverage#csv]' type='table'>
+<columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+<column datatype='string' name="ticker" ordinal='0' />
+<column datatype='string' name="company" ordinal='1' />
+<column datatype='string' name="exchange" ordinal='2' />
+<column datatype='integer' name="fy" ordinal='3' />
+<column datatype='string' name="panel_status" ordinal='4' />
+<column datatype='date' name="fy_end" ordinal='5' />
+<column datatype='string' name="auditor_firm" ordinal='6' />
+<column datatype='string' name="extraction_confidence" ordinal='7' />
+<column datatype='string' name="status_label" ordinal='8' />
+</columns>
+</relation>
+<metadata-records>
+<metadata-record class='capability'>
+<remote-name />
+<remote-type>0</remote-type>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias />
+<aggregation>Count</aggregation>
+<contains-null>true</contains-null>
+<attributes>
+<attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+<attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+<attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+<attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+<attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+</attributes>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>ticker</remote-name>
+<remote-type>129</remote-type>
+<local-name>[ticker]</local-name>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias>ticker</remote-alias>
+<ordinal>0</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>company</remote-name>
+<remote-type>129</remote-type>
+<local-name>[company]</local-name>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias>company</remote-alias>
+<ordinal>1</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>exchange</remote-name>
+<remote-type>129</remote-type>
+<local-name>[exchange]</local-name>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias>exchange</remote-alias>
+<ordinal>2</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy</remote-name>
+<remote-type>20</remote-type>
+<local-name>[fy]</local-name>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias>fy</remote-alias>
+<ordinal>3</ordinal>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>panel_status</remote-name>
+<remote-type>129</remote-type>
+<local-name>[panel_status]</local-name>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias>panel_status</remote-alias>
+<ordinal>4</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy_end</remote-name>
+<remote-type>133</remote-type>
+<local-name>[fy_end]</local-name>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias>fy_end</remote-alias>
+<ordinal>5</ordinal>
+<local-type>date</local-type>
+<aggregation>Year</aggregation>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_firm</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_firm]</local-name>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias>auditor_firm</remote-alias>
+<ordinal>6</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>extraction_confidence</remote-name>
+<remote-type>129</remote-type>
+<local-name>[extraction_confidence]</local-name>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias>extraction_confidence</remote-alias>
+<ordinal>7</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>status_label</remote-name>
+<remote-type>129</remote-type>
+<local-name>[status_label]</local-name>
+<parent-name>[coverage.csv]</parent-name>
+<remote-alias>status_label</remote-alias>
+<ordinal>8</ordinal>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<scale>1</scale>
+<width>1073741823</width>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+<aliases enabled='yes' />
+<column caption="Ticker" datatype='string' name="[ticker]" role='dimension' type='nominal' />
+<column datatype='string' name="[company]" role='dimension' type='nominal' />
+<column datatype='string' name="[exchange]" role='dimension' type='nominal' />
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column datatype='string' name="[panel_status]" role='dimension' type='nominal' />
+<column datatype='date' name="[fy_end]" role='dimension' type='ordinal' />
+<column datatype='string' name="[auditor_firm]" role='dimension' type='nominal' />
+<column datatype='string' name="[extraction_confidence]" role='dimension' type='nominal' />
+<column caption="Status" datatype='string' name="[status_label]" role='dimension' type='nominal' />
+<column-instance column='[status_label]' derivation='None' name='[none:status_label:nk]' pivot='key' type='nominal' />
+<extract count='-1' enabled='true' units='records'>
+<connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname="C:/path/to/audit-fees/tableau/coverage.hyper" default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='11/21/2026 11:02:20 PM' username='tableau_internal_user'>
+<relation name='Extract' table='[Extract].[Extract]' type='table' />
+<refresh>
+<refresh-event add-from-file-path='coverage' increment-value='%null%' refresh-type='create' rows-inserted='245' timestamp-start='2026-11-21 23:02:20.000' />
+</refresh>
+<metadata-records>
+<metadata-record class='column'>
+<remote-name>ticker</remote-name>
+<remote-type>129</remote-type>
+<local-name>[ticker]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>ticker</remote-alias>
+<ordinal>0</ordinal>
+<family>coverage.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>49</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>company</remote-name>
+<remote-type>129</remote-type>
+<local-name>[company]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>company</remote-alias>
+<ordinal>1</ordinal>
+<family>coverage.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>49</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>exchange</remote-name>
+<remote-type>129</remote-type>
+<local-name>[exchange]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>exchange</remote-alias>
+<ordinal>2</ordinal>
+<family>coverage.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>2</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy</remote-name>
+<remote-type>20</remote-type>
+<local-name>[fy]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>fy</remote-alias>
+<ordinal>3</ordinal>
+<family>coverage.csv</family>
+<local-type>integer</local-type>
+<aggregation>Sum</aggregation>
+<approx-count>5</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>panel_status</remote-name>
+<remote-type>129</remote-type>
+<local-name>[panel_status]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>panel_status</remote-alias>
+<ordinal>4</ordinal>
+<family>coverage.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>6</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>fy_end</remote-name>
+<remote-type>133</remote-type>
+<local-name>[fy_end]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>fy_end</remote-alias>
+<ordinal>5</ordinal>
+<family>coverage.csv</family>
+<local-type>date</local-type>
+<aggregation>Year</aggregation>
+<approx-count>35</approx-count>
+<contains-null>true</contains-null>
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>auditor_firm</remote-name>
+<remote-type>129</remote-type>
+<local-name>[auditor_firm]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>auditor_firm</remote-alias>
+<ordinal>6</ordinal>
+<family>coverage.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>11</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>extraction_confidence</remote-name>
+<remote-type>129</remote-type>
+<local-name>[extraction_confidence]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>extraction_confidence</remote-alias>
+<ordinal>7</ordinal>
+<family>coverage.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>3</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+<metadata-record class='column'>
+<remote-name>status_label</remote-name>
+<remote-type>129</remote-type>
+<local-name>[status_label]</local-name>
+<parent-name>[Extract]</parent-name>
+<remote-alias>status_label</remote-alias>
+<ordinal>8</ordinal>
+<family>coverage.csv</family>
+<local-type>string</local-type>
+<aggregation>Count</aggregation>
+<approx-count>6</approx-count>
+<contains-null>true</contains-null>
+<collation flag='0' name='LEN_RUS' />
+</metadata-record>
+</metadata-records>
+</connection>
+</extract>
+<style>
+<style-rule element='mark'>
+<encoding attr='color' field='[none:status_label:nk]' type='palette'>
+<map to='#1f6fb2'><bucket>"Fee in panel"</bucket></map>
+<map to='#d9822b'><bucket>"Fee not disclosed"</bucket></map>
+<map to='#8c8c8c'><bucket>"Report not found"</bucket></map>
+<map to='#a6a6a6'><bucket>"No report published"</bucket></map>
+<map to='#c9c9c9'><bucket>"Excluded"</bucket></map>
+<map to='#e3e3e3'><bucket>"Before listing"</bucket></map>
+</encoding>
+</style-rule>
+</style>
+</datasource>
+</datasources>
+<worksheets>
+<worksheet name="S1 Size">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Bigger companies pay more, but less per dollar of assets (log scales)</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='fee_panel' name='federated.fee_panel' />
+</datasources>
+<datasource-dependencies datasource='federated.fee_panel'>
+<column caption="Audit fee (real 2025 US$)" default-format="n#,##0;-#,##0" datatype='real' name="[audit_fee_usd_real_2025]" role='measure' type='quantitative' />
+<column caption="Auditor" datatype='string' name="[auditor_group]" role='dimension' type='nominal' />
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column caption="Ticker" datatype='string' name="[ticker]" role='dimension' type='nominal' />
+<column datatype='string' name="[total_assets_status]" role='dimension' type='nominal' />
+<column caption="Total assets (US$)" default-format="n#,##0;-#,##0" datatype='real' name="[total_assets_usd]" role='measure' type='quantitative' />
+<column-instance column='[auditor_group]' derivation='None' name='[none:auditor_group:nk]' pivot='key' type='nominal' />
+<column-instance column='[fy]' derivation='None' name='[none:fy:ok]' pivot='key' type='ordinal' />
+<column-instance column='[ticker]' derivation='None' name='[none:ticker:nk]' pivot='key' type='nominal' />
+<column-instance column='[total_assets_status]' derivation='None' name='[none:total_assets_status:nk]' pivot='key' type='nominal' />
+<column-instance column='[audit_fee_usd_real_2025]' derivation='Sum' name='[sum:audit_fee_usd_real_2025:qk]' pivot='key' type='quantitative' />
+<column-instance column='[total_assets_usd]' derivation='Sum' name='[sum:total_assets_usd:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<filter class='categorical' column='[federated.fee_panel].[none:total_assets_status:nk]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:total_assets_status:nk]' member='"ok"' />
+</groupfilter>
+</filter>
+<slices>
+<column>[federated.fee_panel].[none:total_assets_status:nk]</column>
+</slices>
+<aggregation value='true' />
+</view>
+<style>
+<style-rule element='axis'>
+<encoding attr='space' class='0' field='[federated.fee_panel].[sum:total_assets_usd:qk]' field-type='quantitative' fold='true' max='10000000000.0' min='1000000.0' range-type='fixed' scale='log' scope='cols' type='space' />
+<encoding attr='space' class='0' field='[federated.fee_panel].[sum:audit_fee_usd_real_2025:qk]' field-type='quantitative' fold='true' max='10000000.0' min='1000.0' range-type='fixed' scale='log' scope='rows' type='space' />
+</style-rule>
+</style>
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Circle' />
+<encodings>
+<color column='[federated.fee_panel].[none:auditor_group:nk]' />
+<lod column='[federated.fee_panel].[none:ticker:nk]' />
+<lod column='[federated.fee_panel].[none:fy:ok]' />
+</encodings>
+</pane>
+</panes>
+<rows>[federated.fee_panel].[sum:audit_fee_usd_real_2025:qk]</rows>
+<cols>[federated.fee_panel].[sum:total_assets_usd:qk]</cols>
+</table>
+</worksheet>
+<worksheet name="S2 Elasticity by model">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Size elasticity by model: all well below 1</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='drivers' name='federated.drivers' />
+</datasources>
+<datasource-dependencies datasource='federated.drivers'>
+<column caption="Coefficient" default-format="n#,##0.000;-#,##0.000" datatype='real' name="[coef]" role='measure' type='quantitative' />
+<column datatype='string' name="[feature]" role='dimension' type='nominal' />
+<column caption="Model" datatype='string' name="[model]" role='dimension' type='nominal' />
+<column-instance column='[feature]' derivation='None' name='[none:feature:nk]' pivot='key' type='nominal' />
+<column-instance column='[model]' derivation='None' name='[none:model:nk]' pivot='key' type='nominal' />
+<column-instance column='[coef]' derivation='Sum' name='[sum:coef:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<filter class='categorical' column='[federated.drivers].[none:feature:nk]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:feature:nk]' member='"ln_assets"' />
+</groupfilter>
+</filter>
+<filter class='categorical' column='[federated.drivers].[none:model:nk]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:model:nk]' member='"M1 size only"' />
+<groupfilter function='member' level='[none:model:nk]' member='"M2 size + year"' />
+<groupfilter function='member' level='[none:model:nk]' member='"M2 R1 closing-rate fee"' />
+<groupfilter function='member' level='[none:model:nk]' member='"M2 R2 USD/ZWG fees FY2023-25"' />
+<groupfilter function='member' level='[none:model:nk]' member='"M2 R3 high confidence only"' />
+<groupfilter function='member' level='[none:model:nk]' member='"M2 R4 audit-only fee labels"' />
+<groupfilter function='member' level='[none:model:nk]' member='"M3 full"' />
+</groupfilter>
+</filter>
+<slices>
+<column>[federated.drivers].[none:feature:nk]</column>
+<column>[federated.drivers].[none:model:nk]</column>
+</slices>
+<aggregation value='true' />
+</view>
+<style>
+<style-rule element='axis'>
+<encoding attr='space' class='0' field='[federated.drivers].[sum:coef:qk]' field-type='quantitative' fold='true' max='1.0' min='0.0' range-type='fixed' scope='cols' type='space' />
+</style-rule>
+</style>
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Circle' />
+<encodings>
+<text column='[federated.drivers].[sum:coef:qk]' />
+</encodings>
+<style>
+<style-rule element='mark'>
+<format attr='mark-labels-show' value='true' />
+<format attr='mark-labels-cull' value='true' />
+</style-rule>
+</style>
+</pane>
+</panes>
+<rows>[federated.drivers].[none:model:nk]</rows>
+<cols>[federated.drivers].[sum:coef:qk]</cols>
+</table>
+</worksheet>
+<worksheet name="S3 Fee per US$1m">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Median fee per US$1m of assets fell from US$2,936 to US$1,844</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='fee_summary' name='federated.fee_summary' />
+</datasources>
+<datasource-dependencies datasource='federated.fee_summary'>
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column caption="Median fee per US$1m of assets (US$)" default-format="n#,##0;-#,##0" datatype='real' name="[median_fee_per_usd1m_assets]" role='measure' type='quantitative' />
+<column-instance column='[fy]' derivation='None' name='[none:fy:ok]' pivot='key' type='ordinal' />
+<column-instance column='[median_fee_per_usd1m_assets]' derivation='Sum' name='[sum:median_fee_per_usd1m_assets:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Bar' />
+<encodings>
+<text column='[federated.fee_summary].[sum:median_fee_per_usd1m_assets:qk]' />
+</encodings>
+<style>
+<style-rule element='mark'>
+<format attr='mark-labels-show' value='true' />
+<format attr='mark-labels-cull' value='true' />
+</style-rule>
+</style>
+</pane>
+</panes>
+<rows>[federated.fee_summary].[sum:median_fee_per_usd1m_assets:qk]</rows>
+<cols>[federated.fee_summary].[none:fy:ok]</cols>
+</table>
+</worksheet>
+<worksheet name="S4 Total fees">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Total disclosed fees, real 2025 US$ (issuer set varies)</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='fee_summary' name='federated.fee_summary' />
+</datasources>
+<datasource-dependencies datasource='federated.fee_summary'>
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column datatype='integer' name="[n_fees]" role='measure' type='quantitative' />
+<column caption="Total disclosed fees (real 2025 US$)" default-format="n#,##0;-#,##0" datatype='real' name="[total_fee_usd_real_2025]" role='measure' type='quantitative' />
+<column-instance column='[fy]' derivation='None' name='[none:fy:ok]' pivot='key' type='ordinal' />
+<column-instance column='[n_fees]' derivation='Sum' name='[sum:n_fees:qk]' pivot='key' type='quantitative' />
+<column-instance column='[total_fee_usd_real_2025]' derivation='Sum' name='[sum:total_fee_usd_real_2025:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Bar' />
+<encodings>
+<text column='[federated.fee_summary].[sum:total_fee_usd_real_2025:qk]' />
+</encodings>
+<style>
+<style-rule element='mark'>
+<format attr='mark-labels-show' value='true' />
+<format attr='mark-labels-cull' value='true' />
+</style-rule>
+</style>
+</pane>
+</panes>
+<rows>[federated.fee_summary].[sum:total_fee_usd_real_2025:qk]</rows>
+<cols>[federated.fee_summary].[none:fy:ok]</cols>
+</table>
+</worksheet>
+<worksheet name="S5 Premiums">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Fee premium % at equal size: only Big 4 is near significance</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='drivers' name='federated.drivers' />
+</datasources>
+<datasource-dependencies datasource='federated.drivers'>
+<column caption="Premium %" datatype='real' default-format="n#,##0.0;-#,##0.0" name='[Calculation_premium_pct]' role='measure' type='quantitative'><calculation class='tableau' formula="(EXP([coef]) - 1) * 100" /></column>
+<column datatype='string' name="[feature]" role='dimension' type='nominal' />
+<column caption="Feature" datatype='string' name="[feature_label]" role='dimension' type='nominal' />
+<column caption="Model" datatype='string' name="[model]" role='dimension' type='nominal' />
+<column-instance column='[feature]' derivation='None' name='[none:feature:nk]' pivot='key' type='nominal' />
+<column-instance column='[feature_label]' derivation='None' name='[none:feature_label:nk]' pivot='key' type='nominal' />
+<column-instance column='[model]' derivation='None' name='[none:model:nk]' pivot='key' type='nominal' />
+<column-instance column='[Calculation_premium_pct]' derivation='Sum' name='[sum:Calculation_premium_pct:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<filter class='categorical' column='[federated.drivers].[none:model:nk]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:model:nk]' member='"M3 full"' />
+</groupfilter>
+</filter>
+<filter class='categorical' column='[federated.drivers].[none:feature:nk]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:feature:nk]' member='"is_big4"' />
+<groupfilter function='member' level='[none:feature:nk]' member='"ias29_applied"' />
+<groupfilter function='member' level='[none:feature:nk]' member='"loss_flag"' />
+<groupfilter function='member' level='[none:feature:nk]' member='"opinion_modified"' />
+</groupfilter>
+</filter>
+<sort class='computed' column='[federated.drivers].[none:feature_label:nk]' direction='DESC' using='[federated.drivers].[sum:Calculation_premium_pct:qk]' />
+<slices>
+<column>[federated.drivers].[none:model:nk]</column>
+<column>[federated.drivers].[none:feature:nk]</column>
+</slices>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Bar' />
+<encodings>
+<color column='[federated.drivers].[none:feature_label:nk]' />
+<text column='[federated.drivers].[sum:Calculation_premium_pct:qk]' />
+</encodings>
+<style>
+<style-rule element='mark'>
+<format attr='mark-labels-show' value='true' />
+<format attr='mark-labels-cull' value='true' />
+</style-rule>
+</style>
+</pane>
+</panes>
+<rows>[federated.drivers].[none:feature_label:nk]</rows>
+<cols>[federated.drivers].[sum:Calculation_premium_pct:qk]</cols>
+</table>
+</worksheet>
+<worksheet name="S6 Forced switch">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Forced switchers' fees fell more, FY2023-25 (mean change %; 8 issuers, suggestive)</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='switchers' name='federated.switchers' />
+</datasources>
+<datasource-dependencies datasource='federated.switchers'>
+<column caption="Mean fee change % (closing rate)" datatype='real' default-format="n#,##0.0;-#,##0.0" name='[Calculation_change_closing]' role='measure' type='quantitative'><calculation class='tableau' formula="(EXP(AVG([d_ln_fee_closing])) - 1) * 100" /></column>
+<column caption="Mean fee change % (by rule)" datatype='real' default-format="n#,##0.0;-#,##0.0" name='[Calculation_change_rule]' role='measure' type='quantitative'><calculation class='tableau' formula="(EXP(AVG([d_ln_fee])) - 1) * 100" /></column>
+<column caption="Group" datatype='string' name="[group]" role='dimension' type='nominal' />
+<column-instance column='[group]' derivation='None' name='[none:group:nk]' pivot='key' type='nominal' />
+<column-instance column='[Calculation_change_closing]' derivation='User' name='[usr:Calculation_change_closing:qk]' pivot='key' type='quantitative' />
+<column-instance column='[Calculation_change_rule]' derivation='User' name='[usr:Calculation_change_rule:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Bar' />
+<encodings>
+<color column='[federated.switchers].[none:group:nk]' />
+</encodings>
+</pane>
+<pane id='1' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.switchers].[usr:Calculation_change_rule:qk]'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Bar' />
+<encodings>
+<color column='[federated.switchers].[none:group:nk]' />
+<text column='[federated.switchers].[usr:Calculation_change_rule:qk]' />
+</encodings>
+<style>
+<style-rule element='mark'>
+<format attr='mark-labels-show' value='true' />
+<format attr='mark-labels-cull' value='true' />
+</style-rule>
+</style>
+</pane>
+<pane id='2' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.switchers].[usr:Calculation_change_closing:qk]'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Bar' />
+<encodings>
+<color column='[federated.switchers].[none:group:nk]' />
+<text column='[federated.switchers].[usr:Calculation_change_closing:qk]' />
+</encodings>
+<style>
+<style-rule element='mark'>
+<format attr='mark-labels-show' value='true' />
+<format attr='mark-labels-cull' value='true' />
+</style-rule>
+</style>
+</pane>
+</panes>
+<rows>[federated.switchers].[none:group:nk]</rows>
+<cols>[federated.switchers].[usr:Calculation_change_rule:qk] / [federated.switchers].[usr:Calculation_change_closing:qk]</cols>
+</table>
+</worksheet>
+<worksheet name="S7 Coverage">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>189 of 245 issuer-years have a usable audit fee</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='coverage' name='federated.coverage' />
+</datasources>
+<datasource-dependencies datasource='federated.coverage'>
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column caption="Status" datatype='string' name="[status_label]" role='dimension' type='nominal' />
+<column caption="Ticker" datatype='string' name="[ticker]" role='dimension' type='nominal' />
+<column-instance column='[ticker]' derivation='Count' name='[cnt:ticker:qk]' pivot='key' type='quantitative' />
+<column-instance column='[fy]' derivation='None' name='[none:fy:ok]' pivot='key' type='ordinal' />
+<column-instance column='[status_label]' derivation='None' name='[none:status_label:nk]' pivot='key' type='nominal' />
+</datasource-dependencies>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Bar' />
+<encodings>
+<color column='[federated.coverage].[none:status_label:nk]' />
+</encodings>
+</pane>
+</panes>
+<rows>[federated.coverage].[cnt:ticker:qk]</rows>
+<cols>[federated.coverage].[none:fy:ok]</cols>
+</table>
+</worksheet>
+<worksheet name="S8 Findings">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Every number, with its source row (result_findings.csv)</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='findings' name='federated.findings' />
+</datasources>
+<datasource-dependencies datasource='federated.findings'>
+<column caption="Finding" datatype='string' name="[finding]" role='dimension' type='nominal' />
+<column caption="Value" default-format="n#,##0.000;-#,##0.000" datatype='real' name="[number]" role='measure' type='quantitative' />
+<column caption="Question" datatype='string' name="[question_id]" role='dimension' type='nominal' />
+<column caption="Row" datatype='integer' name="[row_id]" role='dimension' type='ordinal' />
+<column-instance column='[finding]' derivation='None' name='[none:finding:nk]' pivot='key' type='nominal' />
+<column-instance column='[question_id]' derivation='None' name='[none:question_id:nk]' pivot='key' type='nominal' />
+<column-instance column='[row_id]' derivation='None' name='[none:row_id:ok]' pivot='key' type='ordinal' />
+<column-instance column='[number]' derivation='Sum' name='[sum:number:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Text' />
+<encodings>
+<text column='[federated.findings].[sum:number:qk]' />
+</encodings>
+</pane>
+</panes>
+<rows>[federated.findings].[none:row_id:ok] / [federated.findings].[none:question_id:nk] / [federated.findings].[none:finding:nk]</rows>
+<cols></cols>
+</table>
+</worksheet>
+<worksheet name="T1 KPI tie-out">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Tie-out: headline KPIs (result_findings rows)</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='findings' name='federated.findings' />
+</datasources>
+<datasource-dependencies datasource='federated.findings'>
+<column caption="Finding" datatype='string' name="[finding]" role='dimension' type='nominal' />
+<column caption="Value" default-format="n#,##0.000;-#,##0.000" datatype='real' name="[number]" role='measure' type='quantitative' />
+<column caption="Row" datatype='integer' name="[row_id]" role='dimension' type='ordinal' />
+<column-instance column='[finding]' derivation='None' name='[none:finding:nk]' pivot='key' type='nominal' />
+<column-instance column='[row_id]' derivation='None' name='[none:row_id:ok]' pivot='key' type='ordinal' />
+<column-instance column='[number]' derivation='Sum' name='[sum:number:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<filter class='categorical' column='[federated.findings].[none:row_id:ok]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:row_id:ok]' member="0" />
+<groupfilter function='member' level='[none:row_id:ok]' member="1" />
+<groupfilter function='member' level='[none:row_id:ok]' member="10" />
+<groupfilter function='member' level='[none:row_id:ok]' member="11" />
+<groupfilter function='member' level='[none:row_id:ok]' member="14" />
+<groupfilter function='member' level='[none:row_id:ok]' member="15" />
+</groupfilter>
+</filter>
+<slices>
+<column>[federated.findings].[none:row_id:ok]</column>
+</slices>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Text' />
+<encodings>
+<text column='[federated.findings].[sum:number:qk]' />
+</encodings>
+</pane>
+</panes>
+<rows>[federated.findings].[none:row_id:ok] / [federated.findings].[none:finding:nk]</rows>
+<cols></cols>
+</table>
+</worksheet>
+<worksheet name="T2 Fees FY2025">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Tie-out: total disclosed fees FY2025, real 2025 US$</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='fee_summary' name='federated.fee_summary' />
+</datasources>
+<datasource-dependencies datasource='federated.fee_summary'>
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column caption="Total disclosed fees (real 2025 US$)" default-format="n#,##0;-#,##0" datatype='real' name="[total_fee_usd_real_2025]" role='measure' type='quantitative' />
+<column-instance column='[fy]' derivation='None' name='[none:fy:ok]' pivot='key' type='ordinal' />
+<column-instance column='[total_fee_usd_real_2025]' derivation='Sum' name='[sum:total_fee_usd_real_2025:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<filter class='categorical' column='[federated.fee_summary].[none:fy:ok]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:fy:ok]' member="2025" />
+</groupfilter>
+</filter>
+<slices>
+<column>[federated.fee_summary].[none:fy:ok]</column>
+</slices>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Text' />
+<encodings>
+<text column='[federated.fee_summary].[sum:total_fee_usd_real_2025:qk]' />
+</encodings>
+</pane>
+</panes>
+<rows>[federated.fee_summary].[none:fy:ok]</rows>
+<cols></cols>
+</table>
+</worksheet>
+<worksheet name="T3 Median FY2025">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Tie-out: median fee FY2025, real 2025 US$</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='fee_summary' name='federated.fee_summary' />
+</datasources>
+<datasource-dependencies datasource='federated.fee_summary'>
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column caption="Median fee (real 2025 US$)" default-format="n#,##0;-#,##0" datatype='real' name="[median_fee_usd_real_2025]" role='measure' type='quantitative' />
+<column-instance column='[fy]' derivation='None' name='[none:fy:ok]' pivot='key' type='ordinal' />
+<column-instance column='[median_fee_usd_real_2025]' derivation='Sum' name='[sum:median_fee_usd_real_2025:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<filter class='categorical' column='[federated.fee_summary].[none:fy:ok]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:fy:ok]' member="2025" />
+</groupfilter>
+</filter>
+<slices>
+<column>[federated.fee_summary].[none:fy:ok]</column>
+</slices>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Text' />
+<encodings>
+<text column='[federated.fee_summary].[sum:median_fee_usd_real_2025:qk]' />
+</encodings>
+</pane>
+</panes>
+<rows>[federated.fee_summary].[none:fy:ok]</rows>
+<cols></cols>
+</table>
+</worksheet>
+<worksheet name="T4 DLTA FY2025">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Tie-out: Delta FY2025 audit fee, US$</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='fee_panel' name='federated.fee_panel' />
+</datasources>
+<datasource-dependencies datasource='federated.fee_panel'>
+<column caption="Audit fee (US$)" default-format="n#,##0;-#,##0" datatype='real' name="[audit_fee_usd]" role='measure' type='quantitative' />
+<column caption="Financial year" datatype='integer' name="[fy]" role='dimension' type='ordinal' />
+<column caption="Ticker" datatype='string' name="[ticker]" role='dimension' type='nominal' />
+<column-instance column='[fy]' derivation='None' name='[none:fy:ok]' pivot='key' type='ordinal' />
+<column-instance column='[ticker]' derivation='None' name='[none:ticker:nk]' pivot='key' type='nominal' />
+<column-instance column='[audit_fee_usd]' derivation='Sum' name='[sum:audit_fee_usd:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<filter class='categorical' column='[federated.fee_panel].[none:ticker:nk]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:ticker:nk]' member='"DLTA.ZW"' />
+</groupfilter>
+</filter>
+<filter class='categorical' column='[federated.fee_panel].[none:fy:ok]'>
+<groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+<groupfilter function='member' level='[none:fy:ok]' member="2025" />
+</groupfilter>
+</filter>
+<slices>
+<column>[federated.fee_panel].[none:ticker:nk]</column>
+<column>[federated.fee_panel].[none:fy:ok]</column>
+</slices>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Text' />
+<encodings>
+<text column='[federated.fee_panel].[sum:audit_fee_usd:qk]' />
+</encodings>
+</pane>
+</panes>
+<rows>[federated.fee_panel].[none:ticker:nk] / [federated.fee_panel].[none:fy:ok]</rows>
+<cols></cols>
+</table>
+</worksheet>
+<worksheet name="T5 Panel rows">
+<layout-options>
+<title>
+<formatted-text>
+<run bold='true' fontsize='11'>Tie-out: issuer-years with a fee</run>
+</formatted-text>
+</title>
+</layout-options>
+<table>
+<view>
+<datasources>
+<datasource caption='fee_panel' name='federated.fee_panel' />
+</datasources>
+<datasource-dependencies datasource='federated.fee_panel'>
+<column caption="Ticker" datatype='string' name="[ticker]" role='dimension' type='nominal' />
+<column-instance column='[ticker]' derivation='Count' name='[cnt:ticker:qk]' pivot='key' type='quantitative' />
+</datasource-dependencies>
+<aggregation value='true' />
+</view>
+<style />
+<panes>
+<pane selection-relaxation-option='selection-relaxation-allow'>
+<view>
+<breakdown value='auto' />
+</view>
+<mark class='Text' />
+<encodings>
+<text column='[federated.fee_panel].[cnt:ticker:qk]' />
+</encodings>
+</pane>
+</panes>
+<rows></rows>
+<cols></cols>
+</table>
+</worksheet>
+</worksheets>
+<dashboards>
+<dashboard name="Audit fees, ZSE and VFEX">
+<style />
+<size maxheight='800' maxwidth='1200' minheight='800' minwidth='1200' />
+<zones>
+<zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+<zone h='5000' id='3' type-v2='title' w='98400' x='800' y='800' />
+<zone h='33000' id='4' name="S1 Size" w='44000' x='800' y='6000'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='33000' id='5' name="S2 Elasticity by model" w='43600' x='55600' y='6000'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='28000' id='6' name="S3 Fee per US$1m" w='32600' x='800' y='39500'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='28000' id='7' name="S4 Total fees" w='32600' x='33600' y='39500'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='28000' id='8' name="S5 Premiums" w='32800' x='66400' y='39500'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='27000' id='9' name="S6 Forced switch" w='38000' x='800' y='68000'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='27000' id='10' name="S7 Coverage" w='38000' x='50200' y='68000'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='20000' id='11' name="S1 Size" pane-specification-id='0' param="[federated.fee_panel].[none:auditor_group:nk]" type-v2='color' w='10000' x='44800' y='6000'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='14000' id='12' name="S6 Forced switch" pane-specification-id='0' param="[federated.switchers].[none:group:nk]" type-v2='color' w='11200' x='38800' y='68000'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='22000' id='13' name="S7 Coverage" pane-specification-id='0' param="[federated.coverage].[none:status_label:nk]" type-v2='color' w='10800' x='88400' y='68000'><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone h='3700' id='14' type-v2='text' w='98400' x='800' y='95500'><formatted-text><run fontcolor='#595959' fontsize='9'>Source: UMFDOP Agent 4 result tables and mart exports; data as of 2026-11-19. Amounts in US$; real = 2025 US$ (US CPI). Public annual reports, FY2021-FY2025.</run></formatted-text><zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='4' /></zone-style></zone>
+<zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='8' /></zone-style>
+</zone>
+</zones>
+</dashboard>
+<dashboard name="What drives audit fees on the ZSE and VFEX" type='storyboard'>
+<style />
+<size maxheight='900' maxwidth='1216' minheight='900' minwidth='1216' />
+<zones>
+<zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+<zone h='98340' id='1' param='vert' removable='false' type-v2='layout-flow' w='98426' x='787' y='830'>
+<zone h='3423' id='3' type-v2='title' w='98426' x='787' y='830' />
+<zone h='14000' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='98426' x='787' y='4253' />
+<zone h='80917' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='98426' x='787' y='18253'>
+<flipboard active-id='1' nav-type='caption' show-nav-arrows='true'>
+<story-points>
+<story-point caption="Elasticity 0.647: fees rise less than size" captured-sheet="S1 Size" id='1' />
+<story-point caption="Every model puts the elasticity at 0.59-0.68" captured-sheet="S2 Elasticity by model" id='2' />
+<story-point caption="Fee per US$1m of assets: US$2,936 to US$1,844" captured-sheet="S3 Fee per US$1m" id='3' />
+<story-point caption="At equal size, only Big 4 (+50.8%) is borderline" captured-sheet="S5 Premiums" id='4' />
+<story-point caption="Forced switchers: fees grew 41% less (8 issuers)" captured-sheet="S6 Forced switch" id='5' />
+<story-point caption="189 of 245 issuer-years disclose a usable fee" captured-sheet="S7 Coverage" id='6' />
+</story-points>
+</flipboard>
+</zone>
+</zone>
+<zone-style><format attr='border-color' value='#444444' /><format attr='border-style' value='none' /><format attr='border-width' value='0' /><format attr='margin' value='8' /></zone-style>
+</zone>
+</zones>
+</dashboard>
+</dashboards>
+<windows source-height='30'>
+<window class='worksheet' name="S1 Size"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge><edge name='right'><strip size='160'><card pane-specification-id='0' param='[federated.fee_panel].[none:auditor_group:nk]' type='color' /></strip></edge></cards></window>
+<window class='worksheet' name="S2 Elasticity by model"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='worksheet' name="S3 Fee per US$1m"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='worksheet' name="S4 Total fees"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='worksheet' name="S5 Premiums"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='worksheet' name="S6 Forced switch"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge><edge name='right'><strip size='160'><card pane-specification-id='0' param='[federated.switchers].[none:group:nk]' type='color' /></strip></edge></cards></window>
+<window class='worksheet' name="S7 Coverage"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge><edge name='right'><strip size='160'><card pane-specification-id='0' param='[federated.coverage].[none:status_label:nk]' type='color' /></strip></edge></cards></window>
+<window class='worksheet' name="S8 Findings"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='worksheet' name="T1 KPI tie-out"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='worksheet' name="T2 Fees FY2025"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='worksheet' name="T3 Median FY2025"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='worksheet' name="T4 DLTA FY2025"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='worksheet' name="T5 Panel rows"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards></window>
+<window class='dashboard' name="Audit fees, ZSE and VFEX"><viewpoints><viewpoint name="S1 Size"><zoom type='entire-view' /></viewpoint><viewpoint name="S2 Elasticity by model"><zoom type='entire-view' /></viewpoint><viewpoint name="S3 Fee per US$1m"><zoom type='entire-view' /></viewpoint><viewpoint name="S4 Total fees"><zoom type='entire-view' /></viewpoint><viewpoint name="S5 Premiums"><zoom type='entire-view' /></viewpoint><viewpoint name="S6 Forced switch"><zoom type='entire-view' /></viewpoint><viewpoint name="S7 Coverage"><zoom type='entire-view' /></viewpoint></viewpoints><active id='-1' /></window>
+<window class='dashboard' maximized='true' name="What drives audit fees on the ZSE and VFEX"><viewpoints /><active id='1' /></window>
+</windows>
+</workbook>

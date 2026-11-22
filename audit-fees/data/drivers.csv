@@ -1,0 +1,74 @@
+row_id,question_id,model,feature,coef,ci_low,ci_high,p_value,ci_low_cluster,ci_high_cluster,p_value_cluster,vif,n,feature_label
+0,BQ1,M1 size only,const,0.6689,-1.5479,2.8857,0.5542,-2.0669,3.4047,0.6318,,140,Constant
+1,BQ1,M1 size only,ln_assets,0.6402,0.5204,0.7601,0.0,0.4921,0.7883,0.0,1.0,140,Size: ln total assets (elasticity)
+2,BQ1,M2 size + year,const,0.7096,-1.3542,2.7734,0.5004,-1.9866,3.4058,0.606,,140,Constant
+3,BQ1,M2 size + year,ln_assets,0.6472,0.5367,0.7578,0.0,0.5031,0.7913,0.0,1.0071,140,Size: ln total assets (elasticity)
+4,BQ1,M2 size + year,fy2022,0.3278,-0.106,0.7616,0.1385,-0.0648,0.7205,0.1018,1.411,140,FY2022
+5,BQ1,M2 size + year,fy2023,-0.0021,-0.4557,0.4514,0.9926,-0.2992,0.2949,0.9887,1.4697,140,FY2023
+6,BQ1,M2 size + year,fy2024,-0.3705,-0.7351,-0.006,0.0464,-0.6798,-0.0612,0.0189,1.4882,140,FY2024
+7,BQ1,M2 size + year,fy2025,-0.5821,-0.9492,-0.2149,0.0019,-0.808,-0.3561,0.0,1.5722,140,FY2025
+8,BQ1,M2 R1 closing-rate fee,const,0.4959,-1.5211,2.5129,0.6299,-2.2424,3.2342,0.7226,,140,Constant
+9,BQ1,M2 R1 closing-rate fee,ln_assets,0.6504,0.5428,0.7581,0.0,0.5043,0.7966,0.0,1.0071,140,Size: ln total assets (elasticity)
+10,BQ1,M2 R1 closing-rate fee,fy2022,-0.0879,-0.5077,0.3318,0.6814,-0.4625,0.2867,0.6455,1.411,140,FY2022
+11,BQ1,M2 R1 closing-rate fee,fy2023,-0.2158,-0.6422,0.2106,0.3212,-0.4989,0.0673,0.1352,1.4697,140,FY2023
+12,BQ1,M2 R1 closing-rate fee,fy2024,-0.4036,-0.778,-0.0291,0.0347,-0.7299,-0.0772,0.0154,1.4882,140,FY2024
+13,BQ1,M2 R1 closing-rate fee,fy2025,-0.4403,-0.804,-0.0766,0.0177,-0.6609,-0.2196,0.0001,1.5722,140,FY2025
+14,BQ1,M2 R2 USD/ZWG fees FY2023-25,const,-0.4691,-2.8643,1.9261,0.7011,-2.9767,2.0385,0.7139,,67,Constant
+15,BQ1,M2 R2 USD/ZWG fees FY2023-25,ln_assets,0.6817,0.5537,0.8096,0.0,0.5423,0.8211,0.0,1.0021,67,Size: ln total assets (elasticity)
+16,BQ1,M2 R2 USD/ZWG fees FY2023-25,fy2024,0.1631,-0.4693,0.7956,0.6131,-0.2781,0.6044,0.4687,2.8679,67,FY2024
+17,BQ1,M2 R2 USD/ZWG fees FY2023-25,fy2025,-0.0311,-0.6546,0.5924,0.9221,-0.5069,0.4447,0.8981,2.8712,67,FY2025
+18,BQ1,M2 R3 high confidence only,const,0.9241,-1.1487,2.9969,0.3822,-1.7216,3.5697,0.4936,,90,Constant
+19,BQ1,M2 R3 high confidence only,ln_assets,0.6343,0.5206,0.7479,0.0,0.4882,0.7803,0.0,1.0459,90,Size: ln total assets (elasticity)
+20,BQ1,M2 R3 high confidence only,fy2022,0.1813,-0.2817,0.6443,0.4427,-0.2527,0.6154,0.4129,1.3636,90,FY2022
+21,BQ1,M2 R3 high confidence only,fy2023,-0.0733,-0.6394,0.4927,0.7996,-0.4756,0.329,0.7209,1.4506,90,FY2023
+22,BQ1,M2 R3 high confidence only,fy2024,-0.2554,-0.7209,0.2101,0.2822,-0.6297,0.1189,0.1811,1.3947,90,FY2024
+23,BQ1,M2 R3 high confidence only,fy2025,-0.5906,-0.9985,-0.1828,0.0045,-0.8576,-0.3237,0.0,1.467,90,FY2025
+24,BQ1,M2 R4 audit-only fee labels,const,0.0436,-2.1312,2.2184,0.9687,-2.684,2.7712,0.975,,116,Constant
+25,BQ1,M2 R4 audit-only fee labels,ln_assets,0.68,0.5634,0.7966,0.0,0.534,0.826,0.0,1.0153,116,Size: ln total assets (elasticity)
+26,BQ1,M2 R4 audit-only fee labels,fy2022,0.3103,-0.1307,0.7513,0.1678,-0.1165,0.7372,0.1542,1.3628,116,FY2022
+27,BQ1,M2 R4 audit-only fee labels,fy2023,-0.0212,-0.545,0.5025,0.9366,-0.3769,0.3344,0.9068,1.4298,116,FY2023
+28,BQ1,M2 R4 audit-only fee labels,fy2024,-0.305,-0.7103,0.1002,0.1402,-0.6495,0.0394,0.0826,1.4605,116,FY2024
+29,BQ1,M2 R4 audit-only fee labels,fy2025,-0.6835,-1.0665,-0.3005,0.0005,-0.9317,-0.4353,0.0,1.5309,116,FY2025
+30,BQ3_BQ4,M3 full,const,0.3298,-2.2319,2.8915,0.8008,-2.9241,3.5837,0.8425,,111,Constant
+31,BQ3_BQ4,M3 full,ln_assets,0.5868,0.444,0.7296,0.0,0.4068,0.7668,0.0,1.1147,111,Size: ln total assets (elasticity)
+32,BQ3_BQ4,M3 full,fy2022,0.5111,-0.0067,1.029,0.0531,0.0653,0.957,0.0246,1.5831,111,FY2022
+33,BQ3_BQ4,M3 full,fy2023,0.1977,-0.3158,0.7112,0.4505,-0.1964,0.5918,0.3255,1.6627,111,FY2023
+34,BQ3_BQ4,M3 full,fy2024,-0.008,-0.4633,0.4472,0.9724,-0.3771,0.361,0.966,1.9203,111,FY2024
+35,BQ3_BQ4,M3 full,fy2025,-0.1654,-0.716,0.3853,0.5562,-0.581,0.2503,0.4356,2.4065,111,FY2025
+36,BQ3_BQ4,M3 full,is_big4,0.411,0.0484,0.7735,0.0263,-0.0232,0.8451,0.0635,1.3684,111,Big 4 auditor
+37,BQ3_BQ4,M3 full,opinion_modified,-0.0516,-0.3897,0.2865,0.7648,-0.4873,0.3841,0.8164,1.2112,111,Modified opinion
+38,BQ3_BQ4,M3 full,ias29_applied,0.2499,-0.1368,0.6367,0.2053,-0.1572,0.657,0.2289,1.3417,111,IAS 29 applied
+39,BQ3_BQ4,M3 full,loss_flag,0.141,-0.2579,0.5398,0.4886,-0.1693,0.4512,0.3732,1.1114,111,Loss year
+40,BQ3_BQ4,M3 full,ln_lag,0.1893,-0.097,0.4757,0.195,-0.1112,0.4899,0.2169,1.1353,111,Audit lag: ln days (elasticity)
+41,BQ3_BQ4,M2 size + year on the M3 rows,const,0.847,-1.5548,3.2487,0.4895,-2.1249,3.8188,0.5764,,111,Constant
+42,BQ3_BQ4,M2 size + year on the M3 rows,ln_assets,0.6365,0.5066,0.7663,0.0,0.4772,0.7957,0.0,1.0028,111,Size: ln total assets (elasticity)
+43,BQ3_BQ4,M2 size + year on the M3 rows,fy2022,0.4603,-0.054,0.9746,0.0794,0.0162,0.9044,0.0422,1.5325,111,FY2022
+44,BQ3_BQ4,M2 size + year on the M3 rows,fy2023,0.1062,-0.4217,0.6341,0.6934,-0.2765,0.4889,0.5866,1.6218,111,FY2023
+45,BQ3_BQ4,M2 size + year on the M3 rows,fy2024,-0.2914,-0.7389,0.1561,0.2019,-0.6626,0.0798,0.124,1.6804,111,FY2024
+46,BQ3_BQ4,M2 size + year on the M3 rows,fy2025,-0.5033,-0.9648,-0.0418,0.0326,-0.8012,-0.2054,0.0009,1.7465,111,FY2025
+47,BQ3_BQ4,"M3 full, closing-rate fee",const,-0.1726,-2.646,2.3007,0.8912,-3.2799,2.9346,0.9133,,111,Constant
+48,BQ3_BQ4,"M3 full, closing-rate fee",ln_assets,0.5918,0.4576,0.726,0.0,0.4185,0.7651,0.0,1.1147,111,Size: ln total assets (elasticity)
+49,BQ3_BQ4,"M3 full, closing-rate fee",fy2022,0.0827,-0.4067,0.5722,0.7404,-0.3332,0.4987,0.6966,1.5831,111,FY2022
+50,BQ3_BQ4,"M3 full, closing-rate fee",fy2023,-0.0179,-0.5041,0.4682,0.9424,-0.4033,0.3674,0.9274,1.6627,111,FY2023
+51,BQ3_BQ4,"M3 full, closing-rate fee",fy2024,-0.0796,-0.5632,0.404,0.747,-0.4988,0.3396,0.7098,1.9203,111,FY2024
+52,BQ3_BQ4,"M3 full, closing-rate fee",fy2025,-0.0802,-0.614,0.4536,0.7684,-0.4869,0.3265,0.6991,2.4065,111,FY2025
+53,BQ3_BQ4,"M3 full, closing-rate fee",is_big4,0.4201,0.0731,0.7671,0.0177,-0.0278,0.868,0.066,1.3684,111,Big 4 auditor
+54,BQ3_BQ4,"M3 full, closing-rate fee",opinion_modified,-0.0483,-0.3685,0.2718,0.7672,-0.4559,0.3592,0.8161,1.2112,111,Modified opinion
+55,BQ3_BQ4,"M3 full, closing-rate fee",ias29_applied,0.105,-0.2735,0.4834,0.5867,-0.2968,0.5068,0.6086,1.3417,111,IAS 29 applied
+56,BQ3_BQ4,"M3 full, closing-rate fee",loss_flag,0.0578,-0.3186,0.4341,0.7636,-0.3083,0.4238,0.7571,1.1114,111,Loss year
+57,BQ3_BQ4,"M3 full, closing-rate fee",ln_lag,0.2755,-0.0295,0.5804,0.0766,-0.0973,0.6483,0.1475,1.1353,111,Audit lag: ln days (elasticity)
+58,BQ3_BQ4,M3b full without audit lag,const,0.9819,-1.3203,3.2841,0.4032,-1.8751,3.8389,0.5006,,119,Constant
+59,BQ3_BQ4,M3b full without audit lag,ln_assets,0.6011,0.4702,0.7321,0.0,0.4352,0.767,0.0,1.1101,119,Size: ln total assets (elasticity)
+60,BQ3_BQ4,M3b full without audit lag,fy2022,0.5075,0.0284,0.9865,0.0379,0.1051,0.9098,0.0134,1.5822,119,FY2022
+61,BQ3_BQ4,M3b full without audit lag,fy2023,0.1683,-0.3149,0.6515,0.4949,-0.2004,0.5369,0.371,1.6194,119,FY2023
+62,BQ3_BQ4,M3b full without audit lag,fy2024,-0.0897,-0.5306,0.3512,0.69,-0.4723,0.2929,0.6458,1.8554,119,FY2024
+63,BQ3_BQ4,M3b full without audit lag,fy2025,-0.2562,-0.7691,0.2566,0.3275,-0.649,0.1365,0.201,2.3547,119,FY2025
+64,BQ3_BQ4,M3b full without audit lag,is_big4,0.3798,0.0491,0.7104,0.0244,-0.0164,0.776,0.0603,1.3401,119,Big 4 auditor
+65,BQ3_BQ4,M3b full without audit lag,opinion_modified,-0.0397,-0.3692,0.2898,0.8135,-0.4637,0.3844,0.8546,1.2458,119,Modified opinion
+66,BQ3_BQ4,M3b full without audit lag,ias29_applied,0.2595,-0.1058,0.6248,0.1639,-0.1294,0.6484,0.191,1.3042,119,IAS 29 applied
+67,BQ3_BQ4,M3b full without audit lag,loss_flag,0.1737,-0.204,0.5514,0.3674,-0.1408,0.4882,0.2791,1.0659,119,Loss year
+68,BQ4,DiD FY2023->FY2025 (rule-based USD),forced_switch_deloitte_pwc,-0.5293,-0.9737,-0.0585,0.0785,,,,,35,Forced switch (Deloitte/PwC clients)
+69,BQ4,DiD FY2023->FY2025 (closing-rate USD),forced_switch_deloitte_pwc,-0.2809,-0.6922,0.1253,0.3373,,,,,35,Forced switch (Deloitte/PwC clients)
+70,BQ4,DiD ZWL-in-FY2023 pairs (rule-based USD),forced_switch_deloitte_pwc,-0.6204,-1.1019,-0.1558,0.0934,,,,,26,Forced switch (Deloitte/PwC clients)
+71,BQ4,DiD ZWL-in-FY2023 pairs (closing-rate USD),forced_switch_deloitte_pwc,-0.4266,-0.9234,0.062,0.2495,,,,,26,Forced switch (Deloitte/PwC clients)
+72,BQ4,DiD excluding TNCI short period (rule-based USD),forced_switch_deloitte_pwc,-0.6017,-1.0253,-0.1378,0.0301,,,,,34,Forced switch (Deloitte/PwC clients)

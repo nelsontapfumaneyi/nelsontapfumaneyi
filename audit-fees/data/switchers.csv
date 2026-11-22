@@ -1,0 +1,36 @@
+ticker,auditor_fy2023,auditor_fy2025,fee_ccy_fy2023,fee_ccy_fy2025,d_ln_fee,d_ln_fee_closing,treated,group
+ARIS.ZW,PwC,,ZWL,USD,-0.2968,0.5996,1,Forced to switch (Deloitte/PwC in FY2023)
+AXIA.VX,BDO,BDO,USD,USD,-0.0319,-0.0319,0,Other auditors
+BAT.ZW,KPMG,KPMG,ZWL,USD,-0.4065,-0.4065,0,Other auditors
+CAFCA.ZW,Grant Thornton,Grant Thornton,ZWL,USD,-0.344,0.5524,0,Other auditors
+CBZ.ZW,KPMG,KPMG,ZWL,ZWG,-0.3407,0.2364,0,Other auditors
+CFI.ZW,Baker Tilly,Baker Tilly,ZWL,ZWG,-1.4043,-0.5121,0,Other auditors
+DLTA.ZW,Ernst & Young,Ernst & Young,ZWL,USD,-1.1033,-0.5826,0,Other auditors
+DZL.ZW,Deloitte,Axcentium,ZWL,USD,-0.875,-0.3214,1,Forced to switch (Deloitte/PwC in FY2023)
+FBC.ZW,KPMG,KPMG,ZWL,USD,-1.4888,-0.9352,0,Other auditors
+FCA.VX,Deloitte,Ernst & Young,USD,USD,0.3883,0.3883,1,Forced to switch (Deloitte/PwC in FY2023)
+FIDL.ZW,Grant Thornton,Grant Thornton,ZWL,USD,1.6863,2.24,0,Other auditors
+FML.ZW,Ernst & Young,,ZWL,USD,0.752,1.3057,0,Other auditors
+HIPO.ZW,Ernst & Young,Ernst & Young,ZWL,USD,-0.4504,0.0703,0,Other auditors
+INN.VX,BDO,BDO,USD,USD,0.2785,0.2785,0,Other auditors
+MASH.ZW,Deloitte,Axcentium,ZWL,USD,-0.7505,-0.1968,1,Forced to switch (Deloitte/PwC in FY2023)
+MEIK.ZW,Ernst & Young,Ernst & Young,ZWL,ZWG,-0.3688,-0.081,0,Other auditors
+MSHL.ZW,Grant Thornton,Grant Thornton,USD,USD,-0.1894,-0.1894,0,Other auditors
+NMBZ.ZW,Ernst & Young,KPMG,ZWL,ZWG,0.6532,1.2303,0,Other auditors
+NPKZ.ZW,Deloitte,Axcentium,ZWL,USD,-1.0808,-0.1844,1,Forced to switch (Deloitte/PwC in FY2023)
+OKZ.ZW,KPMG,KPMG,ZWL,USD,0.1749,0.6956,0,Other auditors
+PHL.VX,KPMG,KPMG,USD,USD,-0.1791,-0.1791,0,Other auditors
+PROL.ZW,KPMG,KPMG,USD,USD,-0.247,-0.247,0,Other auditors
+RIOZ.ZW,Forvis Mazars,Forvis Mazars,ZWL,ZWG,-0.171,0.4061,0,Other auditors
+RTG.ZW,BDO,BDO,ZWL,USD,-0.5932,-0.0395,0,Other auditors
+SACL.ZW,PwC,Grant Thornton,ZWL,ZWG,-0.986,-0.7554,1,Forced to switch (Deloitte/PwC in FY2023)
+SCIL.VX,Ernst & Young,,USD,USD,-0.2002,-0.2002,0,Other auditors
+SEED.ZW,KPMG,,ZWL,USD,0.8809,1.4016,0,Other auditors
+SIM.VX,Ernst & Young,BDO,USD,USD,0.2044,0.2044,0,Other auditors
+TANG.ZW,Deloitte,BDO,ZWL,USD,-1.5148,-0.6184,1,Forced to switch (Deloitte/PwC in FY2023)
+TNCI.ZW,BDO,BDO,ZWL,ZWG,-2.0827,-1.4583,0,Other auditors
+TSL.VX,Grant Thornton,Grant Thornton,ZWL,USD,-0.2246,-0.2246,0,Other auditors
+TURN.ZW,Deloitte,,ZWL,USD,-0.732,-0.1783,1,Forced to switch (Deloitte/PwC in FY2023)
+UNIF.ZW,Grant Thornton,Grant Thornton,ZWL,ZWG,0.1762,0.1996,0,Other auditors
+WILD.ZW,BDO,BDO,ZWL,USD,-0.4841,-0.4841,0,Other auditors
+ZIMR.ZW,Grant Thornton,Grant Thornton,USD,USD,0.059,0.059,0,Other auditors

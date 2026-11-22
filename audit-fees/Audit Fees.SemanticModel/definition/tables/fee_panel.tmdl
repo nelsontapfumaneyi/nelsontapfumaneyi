@@ -1,0 +1,235 @@
+table fee_panel
+	lineageTag: 3dc20fa0-82ff-0cbe-90e4-1c1aba50af84
+
+	column ticker
+		dataType: string
+		lineageTag: dae8959f-da78-0bc1-ea22-e512be8b4dba
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column company
+		dataType: string
+		lineageTag: e7812551-fe26-9872-2776-e9e5c5cb4d27
+		summarizeBy: none
+		sourceColumn: company
+
+		annotation SummarizationSetBy = User
+
+	column exchange
+		dataType: string
+		lineageTag: 575a0d21-3ba9-1699-1b08-2ce875d9479a
+		summarizeBy: none
+		sourceColumn: exchange
+
+		annotation SummarizationSetBy = User
+
+	column fy
+		dataType: int64
+		formatString: 0
+		lineageTag: b1575653-bb69-b383-d50e-c0260cf761df
+		summarizeBy: none
+		sourceColumn: fy
+
+		annotation SummarizationSetBy = User
+
+	column fy_end
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: c5add7ae-3805-ba53-6f75-97c9cdecd96f
+		summarizeBy: none
+		sourceColumn: fy_end
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column auditor_label
+		dataType: string
+		lineageTag: 2d32c3f5-64f8-0bb6-d5c1-92c5e3dcdc68
+		summarizeBy: none
+		sourceColumn: auditor_label
+
+		annotation SummarizationSetBy = User
+
+	column auditor_group
+		dataType: string
+		lineageTag: f039be44-a9ad-323d-9058-44b3b2925e82
+		summarizeBy: none
+		sourceColumn: auditor_group
+
+		annotation SummarizationSetBy = User
+
+	column auditor_network
+		dataType: string
+		lineageTag: f88bfc70-59b3-b8bc-9df4-2d6402eb1fd7
+		summarizeBy: none
+		sourceColumn: auditor_network
+
+		annotation SummarizationSetBy = User
+
+	column is_big4
+		dataType: boolean
+		lineageTag: 1664bd56-7f5b-7319-36f8-66d33657ebff
+		summarizeBy: none
+		sourceColumn: is_big4
+
+		annotation SummarizationSetBy = User
+
+	column opinion_label
+		dataType: string
+		lineageTag: 00e29e03-28e7-1375-2f56-22adc66d7792
+		summarizeBy: none
+		sourceColumn: opinion_label
+
+		annotation SummarizationSetBy = User
+
+	column opinion_modified
+		dataType: boolean
+		lineageTag: f76a38a2-aa7d-fd0e-8654-660ded180bc8
+		summarizeBy: none
+		sourceColumn: opinion_modified
+
+		annotation SummarizationSetBy = User
+
+	column ias29_applied
+		dataType: boolean
+		lineageTag: 22afbd39-1707-e87e-c516-052002381cac
+		summarizeBy: none
+		sourceColumn: ias29_applied
+
+		annotation SummarizationSetBy = User
+
+	column loss_flag
+		dataType: boolean
+		lineageTag: e3511e88-8573-cf2b-dd28-00c15d7365dc
+		summarizeBy: none
+		sourceColumn: loss_flag
+
+		annotation SummarizationSetBy = User
+
+	column audit_lag_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 58b3a0fd-5113-8e70-e2e7-be4c9a477be0
+		summarizeBy: none
+		sourceColumn: audit_lag_days
+
+		annotation SummarizationSetBy = User
+
+	column audit_fee
+		dataType: double
+		formatString: #,0
+		lineageTag: 65d73ce3-5444-e0d8-9421-e1613bfe6414
+		summarizeBy: none
+		sourceColumn: audit_fee
+
+		annotation SummarizationSetBy = User
+
+	column audit_fee_ccy
+		dataType: string
+		lineageTag: f906bc2b-a797-95c8-c684-6ccdd9d253d4
+		summarizeBy: none
+		sourceColumn: audit_fee_ccy
+
+		annotation SummarizationSetBy = User
+
+	column fee_basis
+		dataType: string
+		lineageTag: beb53385-dfd6-5079-76ff-c506a885bf73
+		summarizeBy: none
+		sourceColumn: fee_basis
+
+		annotation SummarizationSetBy = User
+
+	column fee_conversion_rule
+		dataType: string
+		lineageTag: 71084ef0-4987-a9c4-5e39-a8657668fe3c
+		summarizeBy: none
+		sourceColumn: fee_conversion_rule
+
+		annotation SummarizationSetBy = User
+
+	column audit_fee_usd
+		dataType: double
+		formatString: #,0
+		lineageTag: 662cf8e1-281e-37d9-0cb3-edbd650b43b7
+		summarizeBy: none
+		sourceColumn: audit_fee_usd
+
+		annotation SummarizationSetBy = User
+
+	column audit_fee_usd_fy_avg
+		dataType: double
+		formatString: #,0
+		lineageTag: 184f468e-ae01-5b16-d170-bb51714c85e6
+		summarizeBy: none
+		sourceColumn: audit_fee_usd_fy_avg
+
+		annotation SummarizationSetBy = User
+
+	column audit_fee_usd_closing
+		dataType: double
+		formatString: #,0
+		lineageTag: dfa56e2c-56a4-f648-a00c-6515aae9b9c6
+		summarizeBy: none
+		sourceColumn: audit_fee_usd_closing
+
+		annotation SummarizationSetBy = User
+
+	column audit_fee_usd_real_2025
+		dataType: double
+		formatString: #,0
+		lineageTag: 660a15e3-5507-ea68-971b-987de747c540
+		summarizeBy: none
+		sourceColumn: audit_fee_usd_real_2025
+
+		annotation SummarizationSetBy = User
+
+	column audit_fee_usd_closing_real_2025
+		dataType: double
+		formatString: #,0
+		lineageTag: 8bcd9819-469c-375a-cf79-2d8a83536205
+		summarizeBy: none
+		sourceColumn: audit_fee_usd_closing_real_2025
+
+		annotation SummarizationSetBy = User
+
+	column total_assets_usd
+		dataType: double
+		formatString: #,0
+		lineageTag: 4f2f7027-9863-38ce-c529-1656aa4f90a3
+		summarizeBy: none
+		sourceColumn: total_assets_usd
+
+		annotation SummarizationSetBy = User
+
+	column total_assets_status
+		dataType: string
+		lineageTag: 0fa2999c-ff6d-b94e-4b5a-056ca23e1818
+		summarizeBy: none
+		sourceColumn: total_assets_status
+
+		annotation SummarizationSetBy = User
+
+	column extraction_confidence
+		dataType: string
+		lineageTag: 9ed13166-41ea-f4cb-a52d-4ceef4bfb90f
+		summarizeBy: none
+		sourceColumn: extraction_confidence
+
+		annotation SummarizationSetBy = User
+
+	partition fee_panel = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fee_panel.csv"),[Delimiter=",", Columns=26, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"ticker", type text}, {"company", type text}, {"exchange", type text}, {"fy", Int64.Type}, {"fy_end", type date}, {"auditor_label", type text}, {"auditor_group", type text}, {"auditor_network", type text}, {"is_big4", type logical}, {"opinion_label", type text}, {"opinion_modified", type logical}, {"ias29_applied", type logical}, {"loss_flag", type logical}, {"audit_lag_days", type number}, {"audit_fee", type number}, {"audit_fee_ccy", type text}, {"fee_basis", type text}, {"fee_conversion_rule", type text}, {"audit_fee_usd", type number}, {"audit_fee_usd_fy_avg", type number}, {"audit_fee_usd_closing", type number}, {"audit_fee_usd_real_2025", type number}, {"audit_fee_usd_closing_real_2025", type number}, {"total_assets_usd", type number}, {"total_assets_status", type text}, {"extraction_confidence", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

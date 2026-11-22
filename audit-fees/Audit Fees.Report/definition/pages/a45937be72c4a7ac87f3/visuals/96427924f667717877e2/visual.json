@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "96427924f667717877e2",
+  "position": {
+    "x": 20,
+    "y": 686,
+    "z": 30,
+    "height": 28,
+    "width": 1240,
+    "tabOrder": 30
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Source: result_fee_summary.csv. FY2021-FY2023 converted at official ZWL rates; not a like-for-like trend. Data as of 2026-11-19. Amounts in US$; real = 2025 US$ (US CPI).",
+                    "textStyle": {
+                      "fontSize": "9pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

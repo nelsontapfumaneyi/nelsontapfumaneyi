@@ -1,0 +1,272 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "0dce924e313c0906b9b4",
+  "position": {
+    "x": 20,
+    "y": 150,
+    "z": 4,
+    "height": 530,
+    "width": 1240,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "company"
+                }
+              },
+              "queryRef": "fee_panel.company",
+              "nativeQueryRef": "company",
+              "displayName": "Company"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "fy"
+                }
+              },
+              "queryRef": "fee_panel.fy",
+              "nativeQueryRef": "fy",
+              "displayName": "FY"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "exchange"
+                }
+              },
+              "queryRef": "fee_panel.exchange",
+              "nativeQueryRef": "exchange",
+              "displayName": "Exchange"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "auditor_label"
+                }
+              },
+              "queryRef": "fee_panel.auditor_label",
+              "nativeQueryRef": "auditor_label",
+              "displayName": "Auditor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "opinion_label"
+                }
+              },
+              "queryRef": "fee_panel.opinion_label",
+              "nativeQueryRef": "opinion_label",
+              "displayName": "Opinion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "audit_fee"
+                }
+              },
+              "queryRef": "fee_panel.audit_fee",
+              "nativeQueryRef": "audit_fee",
+              "displayName": "Fee as disclosed"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "audit_fee_ccy"
+                }
+              },
+              "queryRef": "fee_panel.audit_fee_ccy",
+              "nativeQueryRef": "audit_fee_ccy",
+              "displayName": "Currency"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "fee_conversion_rule"
+                }
+              },
+              "queryRef": "fee_panel.fee_conversion_rule",
+              "nativeQueryRef": "fee_conversion_rule",
+              "displayName": "Conversion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "audit_fee_usd"
+                }
+              },
+              "queryRef": "fee_panel.audit_fee_usd",
+              "nativeQueryRef": "audit_fee_usd",
+              "displayName": "Fee, US$"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "audit_fee_usd_real_2025"
+                }
+              },
+              "queryRef": "fee_panel.audit_fee_usd_real_2025",
+              "nativeQueryRef": "audit_fee_usd_real_2025",
+              "displayName": "Fee, real 2025 US$"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "total_assets_usd"
+                }
+              },
+              "queryRef": "fee_panel.total_assets_usd",
+              "nativeQueryRef": "total_assets_usd",
+              "displayName": "Total assets, US$"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fee_panel"
+                    }
+                  },
+                  "Property": "extraction_confidence"
+                }
+              },
+              "queryRef": "fee_panel.extraction_confidence",
+              "nativeQueryRef": "extraction_confidence",
+              "displayName": "Confidence"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fee_panel"
+                  }
+                },
+                "Property": "audit_fee_usd_real_2025"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Fees by issuer-year (mart.v_audit_fee_usd), largest real fee first'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

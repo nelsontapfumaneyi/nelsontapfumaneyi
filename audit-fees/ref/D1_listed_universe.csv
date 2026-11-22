@@ -1,0 +1,57 @@
+ticker,company,exchange,zse_issuer_id,status,listing_type,in_core_sample,website_url,fy_ends_with_report,source_url,as_of
+NPKZ.ZW,Nampak Zimbabwe Limited,ZSE,8,active,domestic primary,yes,https://www.nampak.com/zimbabwe.aspx,2023;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+NMBZ.ZW,NMBZ Holdings Limited,ZSE,10,active,domestic primary,yes,https://nmbz.co.zw,2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+OKZ.ZW,OK Zimbabwe Limited,ZSE,11,active,domestic primary,yes,https://www.okziminvestor.com,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+PPC.ZW,Pretoria Portland Cement Limited,ZSE,13,active,JSE primary (South Africa),no,https://www.ppc.co.za/corporate,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+PROL.ZW,Proplastics Limited,ZSE,14,active,domestic primary,yes,https://www.proplastics.co.zw,2022,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+ZBFH.ZW,ZB Financial Holdings Limited,ZSE,15,active,domestic primary,yes,,2024,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+ZECO.ZW,Zeco Holdings Limited,ZSE,16,active,domestic primary,yes,https://www.zecoholdings.co.zw,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+ZIMP.ZW,Zimbabwe Newspapers (1980) Limited,ZSE,17,active,domestic primary,yes,https://www.zimpapers.co.zw,2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+ZSEH.ZW,Zimbabwe Stock Exchange Holdings,ZSE,18,active,domestic primary,yes,,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+ZIMR.ZW,Zimre Holdings Limited,ZSE,20,active,domestic primary,yes,https://www.zhl.co.zw,2023;2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+RTG.ZW,Rainbow Tourism Group Limited,ZSE,21,active,domestic primary,yes,https://www.rtgafrica.com/,2024,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+RIOZ.ZW,RioZim Limited,ZSE,22,active,domestic primary,yes,https://www.riozim.co.zw/,2022,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+SEED.ZW,Seed Co Limited,ZSE,23,active,domestic primary,yes,https://seedcogroup.com/,2024;2025;2026,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+SACL.ZW,Star Africa Corporation Limited,ZSE,25,active,domestic primary,yes,https://www.starafricacorporation.com/,2023;2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+TANG.ZW,Tanganda Limited,ZSE,26,active,domestic primary,yes,https://www.tangandatea.com,2023;2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+TURN.ZW,Turnall Holdings Limited,ZSE,29,active,domestic primary,yes,https://www.turnall.co.zw,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+UNIF.ZW,Unifreight Africa Limited,ZSE,30,active,domestic primary,yes,https://www.swift.co.zw/,2022;2024,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+DZL.ZW,Dairibord Holdings Limited,ZSE,31,active,domestic primary,yes,https://www.dairibord.com,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+DLTA.ZW,Delta Corporation Limited,ZSE,32,active,domestic primary,yes,https://www.delta.co.zw,2023;2025;2026,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+TNCI.ZW,TN CyberTech Investments Holdings Limited,ZSE,33,active,domestic primary,yes,,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+FBC.ZW,FBC Holdings Limited,ZSE,36,active,domestic primary,yes,https://www.fbc.co.zw,2024,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+FIDL.ZW,Fidelity Life Assurance Limited,ZSE,37,active,domestic primary,yes,https://www.fidelitylife.co.zw,2022;2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+FML.ZW,First Mutual Holdings Limited,ZSE,39,active,domestic primary,yes,,2022;2023;2024,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+AFDS.ZW,African Distillers Limited,ZSE,41,active,domestic primary,yes,https://www.africandistillers.co.zw,2026,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+ARTD.ZW,Amalgamated Regional Trading (ART) Holdings Limited,ZSE,42,active,domestic primary,yes,https://www.artcorp.co.zw,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+ARIS.ZW,Ariston Holdings Limited,ZSE,43,active,domestic primary,yes,https://www.ariston.co.zw/,2023;2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+BAT.ZW,British American Tobacco Zimbabwe Limited,ZSE,47,active,domestic primary,yes,http://www.batzimbabwe.com/,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+CAFCA.ZW,Cafca Limited,ZSE,48,active,domestic primary,yes,https://www.cafca.co.zw,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+CBZ.ZW,CBZ Holdings Limited,ZSE,49,active,domestic primary,yes,https://www.cbz.co.zw,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+CFI.ZW,CFI Holdings Limited,ZSE,50,active,domestic primary,yes,http://www.cfigroup.co.zw/,2023,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+GBH.ZW,General Beltings Holdings Limited,ZSE,51,active,domestic primary,yes,,2022;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+HIPO.ZW,Hippo Valley Estates Limited,ZSE,53,active,domestic primary,yes,,2023;2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+HCCL.ZW,Hwange Colliery Company Limited,ZSE,54,active,domestic primary,yes,https://www.hwangecolliery.co.zw/,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+MASH.ZW,Mashonaland Holdings Limited,ZSE,56,active,domestic primary,yes,https://www.masholdings.co.zw/,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+MSHL.ZW,Masimba Holdings Limited,ZSE,57,active,domestic primary,yes,https://www.masimbagroup.com,2023,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+MEIK.ZW,Meikles Limited,ZSE,58,active,domestic primary,yes,https://www.meiklesltd.com,2023;2026,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+COTT.ZW,Cottco Holdings Limited,ZSE,77,active,domestic primary,yes,https://www.cottco.co.zw,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+WILD.ZW,Willdale Limited,ZSE,84,active,domestic primary,yes,https://willdale.co.zw,2023,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=ZSE&market=equity,2026-11-18
+AXIA.VX,Axia Corporation Limited,VFEX,60,active,domestic primary,yes,https://axiacorpltd.com/,2026,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+BIND.VX,Bindura Nickel Corporation Limited,VFEX,61,active,domestic primary,yes,https://binduranickel.co.zw/,2023,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+CMCL.VX,Caledonia Mining Corporation Limited,VFEX,62,active,NYSE American/AIM primary,no,http://caledoniamining.com,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+EDGR.VX,Edgars Stores Limited,VFEX,63,active,domestic primary,yes,https://edgars.co.zw/,2024;2025;2026,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+FCA.VX,First Capital Bank Limited,VFEX,64,active,domestic primary,yes,https://firstcapitalbank.co.zw/,2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+INN.VX,Innscor Africa Limited,VFEX,65,active,domestic primary,yes,http://innscorafrica.com,2023;2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+INV.VX,Invictus Energy Limited,VFEX,66,active,ASX primary,no,https://invictusenergy.com,2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+KAV.VX,Kavango Resources PLC,VFEX,67,active,LSE primary,no,https://www.kavangoresources.com,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+NED.VX,Nedbank Group Zimbabwe Depository Receipt (Issued by Corpserve (Private) Limited),VFEX,69,active,Depository receipt (Nedbank Group),no,https://www.corpserveregistrars.com,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+PHL.VX,Padenga Holdings Limited,VFEX,70,active,domestic primary,yes,https://padenga.com,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+SCIL.VX,Seed Co International Limited,VFEX,71,active,domestic primary,yes,https://seedcogroup.com,2023;2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+SIM.VX,Simbisa Brands Limited,VFEX,72,active,domestic primary,yes,http://simbisabrands.com,2024;2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+WPHL.VX,West Properties Holdings Limited,VFEX,73,active,domestic primary,yes,https://westproperty.co.zw,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+ZIMW.VX,Zimplow Holdings Limited,VFEX,74,active,domestic primary,yes,https://zimplow.co.zw/,2023,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+INFR.VX,Econet InfraCo,VFEX,86,active,domestic primary,yes,https://econetinfraco.co.zw/,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+TSL.VX,TSL Limited,VFEX,87,active,domestic primary,yes,https://tsl.co.zw/,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+OMU.VX,Old Mutual Limited,VFEX,88,active,JSE/LSE primary (Old Mutual Ltd),no,https://www.oldmutual.com/,2025,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18
+AAU.VX,Ariana Resources PLC,VFEX,89,active,AIM primary (Ariana Resources plc),no,,,https://ds88jcmqc11je.cloudfront.net/api/issuers?exchange=VFEX&market=equity,2026-11-18

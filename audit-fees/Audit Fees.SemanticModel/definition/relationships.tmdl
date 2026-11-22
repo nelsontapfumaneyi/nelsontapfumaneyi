@@ -1,0 +1,24 @@
+relationship bc77242a-dd73-0a8b-d005-75594dd13b1d
+	fromColumn: fee_panel.fy
+	toColumn: dim_year.fy
+
+relationship 616a87a5-e0a0-9d0a-0c0a-8292145642a7
+	fromColumn: fee_summary.fy
+	toColumn: dim_year.fy
+
+relationship 14890f3f-7a7c-57cf-7702-0b0c93db755f
+	fromColumn: coverage.fy
+	toColumn: dim_year.fy
+
+relationship 23cfe53a-aae6-2732-1544-6f5a661f3b3f
+	fromColumn: fee_panel.ticker
+	toColumn: dim_issuer.ticker
+
+relationship d8cadf09-4d63-5159-50f3-76097a062c26
+	fromColumn: coverage.ticker
+	toColumn: dim_issuer.ticker
+
+relationship 99ec8da5-fc04-2b1b-9025-768454dac1d6
+	fromColumn: switchers.ticker
+	toColumn: dim_issuer.ticker
+

@@ -1,0 +1,2 @@
+period_start,cpi_index,index_base,series_id,source_id,source_file,loaded_at,reject_reason
+2025-10-01,,1982-84=100,CPIAUCSL,D6,D6_fred_CPIAUCSL.csv,2026-11-19T20:24:31+00:00,missing_value

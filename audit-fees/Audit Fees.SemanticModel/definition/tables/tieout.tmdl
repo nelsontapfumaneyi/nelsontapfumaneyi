@@ -1,0 +1,56 @@
+table tieout
+	lineageTag: 67359a08-6d1b-7920-f4ed-65693f2b50c2
+
+	column ord
+		dataType: int64
+		formatString: 0
+		lineageTag: b1942f63-fb5a-def8-d1fa-7cd16c83ea0d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [ord]
+
+		annotation SummarizationSetBy = User
+
+	column kpi
+		dataType: string
+		lineageTag: b436483e-962d-b62d-c6ef-ba32b0479e27
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [kpi]
+		sortByColumn: ord
+
+		annotation SummarizationSetBy = User
+
+	column expected
+		dataType: double
+		formatString: #,0.###
+		lineageTag: 5e512c5d-463b-069b-66a6-d18b11fdfd5e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [expected]
+
+		annotation SummarizationSetBy = User
+
+	column tolerance
+		dataType: double
+		formatString: #,0.####
+		lineageTag: 2525f31f-5cb1-5a08-d406-e1a84f49e276
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [tolerance]
+
+		annotation SummarizationSetBy = User
+
+	column source
+		dataType: string
+		lineageTag: 58ada7c0-a188-d4b4-8db1-45acd64b37eb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [source]
+
+		annotation SummarizationSetBy = User
+
+	partition tieout = calculated
+		mode: import
+		source = DATATABLE ( "ord", INTEGER, "kpi", STRING, "expected", DOUBLE, "tolerance", DOUBLE, "source", STRING, { { 1, "Size elasticity", 0.647, 0.0005, "result_findings row 0" }, { 2, "R-squared, size only", 0.437, 0.0005, "result_findings row 1" }, { 3, "Big 4 premium %", 50.8, 0.05, "result_findings row 10" }, { 4, "Forced-switch DiD % (finding)", -41.1, 0.05, "result_findings row 11" }, { 5, "Forced-switch DiD % (recomputed from switchers)", -41.1, 0.05, "result_findings row 11" }, { 6, "Median change, same issuers FY2024 to FY2025 %", -10.8, 0.05, "result_findings row 15" }, { 7, "Fee per US$1m of assets FY2025 (recomputed)", 1843.66, 0.5, "result_fee_summary FY2025; findings row 14 = 1,844" }, { 8, "Total disclosed fees FY2025, real 2025 US$", 11844389.29, 1, "result_fee_summary FY2025" }, { 9, "Median fee FY2025, real 2025 US$", 162675.20, 1, "result_fee_summary FY2025" }, { 10, "Issuer-years with a fee", 189, 0, "fee_panel rows" }, { 11, "Issuer-years in scope", 245, 0, "mart.v_panel_coverage rows" }, { 12, "Delta (DLTA.ZW) FY2025 fee, US$", 580000, 0, "fee_panel; brief F14" }, { 13, "Benchmark median fee at US$100m of assets, FY2025, real 2025 US$", 171000, 1000, "Agent 4 pack, Section 3 (about 171k)" } } )
+

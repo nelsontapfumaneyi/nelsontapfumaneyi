@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Audit Fees"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4a437f26-2971-450a-923f-a601c7d5e495"
+  }
+}

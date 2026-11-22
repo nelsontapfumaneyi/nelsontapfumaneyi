@@ -1,0 +1,342 @@
+table _Measures
+	lineageTag: d3fdb41f-e9d9-5bdf-679d-995b57ae2c43
+
+	/// Elasticity of the real fee to total assets, size + year model (result_findings row 0)
+	measure 'Size Elasticity' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 0 )
+		formatString: 0.000
+		displayFolder: Headline
+		lineageTag: 77622cd3-6b10-2016-1ac5-60c18ee25337
+
+	/// R-squared of ln fee on ln assets alone (result_findings row 1)
+	measure 'R2 Size Only' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 1 )
+		formatString: 0.000
+		displayFolder: Headline
+		lineageTag: 71ff8f78-f395-5095-4536-10b07dea97a0
+
+	/// Fee premium when IAS 29 is applied, full model (row 6)
+	measure 'IAS 29 Premium %' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 6 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Headline
+		lineageTag: f2163388-1b4c-c4a2-7851-947157b8e6df
+
+	/// Fee premium for a modified opinion, full model (row 7)
+	measure 'Modified Opinion Premium %' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 7 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Headline
+		lineageTag: 1d2f25c4-d3a5-cdc1-ffc5-819f9679306e
+
+	/// Fee premium in a loss year, full model (row 8)
+	measure 'Loss Year Premium %' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 8 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Headline
+		lineageTag: 6a60f806-e0a6-630a-0050-ce1e8048c61c
+
+	/// Elasticity of the fee to audit lag in days (row 9)
+	measure 'Audit Lag Elasticity' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 9 )
+		formatString: 0.000
+		displayFolder: Headline
+		lineageTag: a7bd00b4-70f9-79dc-7894-46d259c17ff2
+
+	/// Big 4 network fee premium, full model (row 10)
+	measure 'Big 4 Premium %' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 10 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Headline
+		lineageTag: a788785d-8966-0794-c1f4-5dfa05cdc5e3
+
+	/// Fee growth of forced Deloitte/PwC switchers minus others, FY2023 to FY2025, rule-based USD (row 11)
+	measure 'Forced Switch DiD %' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 11 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Headline
+		lineageTag: 73220a60-b4be-c086-8f3a-7edfcc0619be
+
+	/// Same DiD, issuers whose FY2023 fee was in ZWL (row 12)
+	measure 'Forced Switch DiD ZWL Pairs %' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 12 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Headline
+		lineageTag: e121f8f0-cca6-e3d7-8fe1-db24349c73ec
+
+	/// Axcentium-audited issuer-years vs the size + year model (row 13)
+	measure 'Axcentium Gap %' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 13 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Headline
+		lineageTag: f951d0d9-29db-8b8d-3609-3b0a6fba22cf
+
+	/// Median nominal fee per US$1m of total assets, FY2025 (row 14)
+	measure 'Fee Per USD1m Assets FY2025 (finding)' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 14 )
+		formatString: #,0
+		displayFolder: Headline
+		lineageTag: 548f7a4c-1c9b-1c00-25a8-55eedc6176a5
+
+	/// Median change in the real fee, same 36 issuers, FY2024 to FY2025 (row 15)
+	measure 'Median Change Same Issuers %' = CALCULATE ( SUM ( findings[number] ), findings[row_id] = 15 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Headline
+		lineageTag: abea89d1-e31c-76a8-6a66-3860e1262e65
+
+	/// Conversion basis picked in the slicer
+	measure 'Selected Basis' = SELECTEDVALUE ( conversion_basis[basis], "By rule" )
+		displayFolder: Fees
+		lineageTag: 8dc64275-2a69-cb0d-8a42-ca0eec3fc69c
+
+	/// Sum of fees in real 2025 USD on the selected conversion basis
+	measure 'Fees Real 2025 USD' = IF ( [Selected Basis] = "Closing rate", SUM ( fee_panel[audit_fee_usd_closing_real_2025] ), SUM ( fee_panel[audit_fee_usd_real_2025] ) )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: b4a8edb3-4c8f-9588-96d6-28a1c70f771b
+
+	/// Sum of fees in real 2025 USD, rule-based conversion
+	measure 'Fees Real 2025 USD (by rule)' = SUM ( fee_panel[audit_fee_usd_real_2025] )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: 4e1e65e8-7c81-5315-59dc-6bf07b8dc919
+
+	/// Sum of fees in nominal USD, rule-based conversion
+	measure 'Fees USD (nominal)' = SUM ( fee_panel[audit_fee_usd] )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: 8c5b9465-cdc5-9bd5-b9c1-67f22e853d95
+
+	/// Median fee, real 2025 USD, rule-based conversion
+	measure 'Median Fee Real 2025 USD' = MEDIAN ( fee_panel[audit_fee_usd_real_2025] )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: 8de6a5c6-111f-7a09-c4b6-e3dc0efca10c
+
+	/// Total assets in nominal USD, only rows that passed the size check
+	measure 'Assets USD (size-checked)' = CALCULATE ( SUM ( fee_panel[total_assets_usd] ), fee_panel[total_assets_status] = "ok" )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: 4288cc6f-7882-fb66-2ffe-2759475929d8
+
+	/// Issuers with a fee in the panel
+	measure 'Issuers With Fee' = DISTINCTCOUNT ( fee_panel[ticker] )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: 9417afa2-34d2-4d2d-f993-f8e3c52b690e
+
+	/// Total fees by year from result_fee_summary
+	measure 'Total Fees Real 2025 USD (summary)' = SUM ( fee_summary[total_fee_usd_real_2025] )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: b41d4877-9190-8178-b2e7-31cd9237f1f4
+
+	/// Median fee by year from result_fee_summary
+	measure 'Median Fee Real 2025 USD (summary)' = SUM ( fee_summary[median_fee_usd_real_2025] )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: cbb978c5-64e3-8520-78dd-fd8787f6a32c
+
+	/// Median nominal fee per US$1m of assets by year (result_fee_summary)
+	measure 'Fee Per USD1m Assets (summary)' = SUM ( fee_summary[median_fee_per_usd1m_assets] )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: 41d373d5-135c-8458-1b28-715c4a10c4b7
+
+	/// Issuers with a fee by year (result_fee_summary)
+	measure 'Issuers (summary)' = SUM ( fee_summary[n_fees] )
+		formatString: #,0
+		displayFolder: Fees
+		lineageTag: b331abf6-2340-8fd7-f8f9-e8d6d162331c
+
+	/// Model coefficient in log points (result_drivers)
+	measure Coefficient = SUM ( drivers[coef] )
+		formatString: 0.0000
+		displayFolder: Drivers
+		lineageTag: 6ed401fb-f0fd-155c-bab9-65caa913a517
+
+	/// Coefficient of a 0/1 factor as a % premium
+	measure 'Premium %' = VAR b = [Coefficient] RETURN IF ( ISBLANK ( b ), BLANK (), ( EXP ( b ) - 1 ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Drivers
+		lineageTag: 705c8fbd-69e3-f227-b083-1dd7fa7d7407
+
+	/// Lower 95% issuer-clustered bound as %
+	measure 'Premium CI Low %' = VAR b = SUM ( drivers[ci_low_cluster] ) RETURN IF ( ISBLANK ( b ), BLANK (), ( EXP ( b ) - 1 ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Drivers
+		lineageTag: a8357c93-ab0b-727a-28ca-fb2b93affb78
+
+	/// Upper 95% issuer-clustered bound as %
+	measure 'Premium CI High %' = VAR b = SUM ( drivers[ci_high_cluster] ) RETURN IF ( ISBLANK ( b ), BLANK (), ( EXP ( b ) - 1 ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Drivers
+		lineageTag: e0b9b761-3745-9d29-3f94-79d5c361de9f
+
+	/// Issuer-clustered p-value
+	measure 'p-value (clustered)' = SUM ( drivers[p_value_cluster] )
+		formatString: 0.000
+		displayFolder: Drivers
+		lineageTag: d2273569-c1a2-4ff3-58f6-13b85af49ec1
+
+	/// Lower bound, full model
+	measure 'CI Low % (M3)' = CALCULATE ( [Premium CI Low %], drivers[model] = "M3 full", KEEPFILTERS ( drivers[feature] IN {"is_big4", "ias29_applied", "loss_flag", "opinion_modified"} ) )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Drivers
+		lineageTag: 4c76c062-6b48-4f7f-8be7-333b437ebfdb
+
+	/// Upper bound, full model
+	measure 'CI High % (M3)' = CALCULATE ( [Premium CI High %], drivers[model] = "M3 full", KEEPFILTERS ( drivers[feature] IN {"is_big4", "ias29_applied", "loss_flag", "opinion_modified"} ) )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Drivers
+		lineageTag: 7a533cf1-02d2-fe04-9bca-1ea9326ffcf7
+
+	/// Clustered p-value, full model
+	measure 'p-value (M3)' = CALCULATE ( [p-value (clustered)], drivers[model] = "M3 full", KEEPFILTERS ( drivers[feature] IN {"is_big4", "ias29_applied", "loss_flag", "opinion_modified"} ) )
+		formatString: 0.000
+		displayFolder: Drivers
+		lineageTag: a3183c3d-95c8-f75e-1148-781087086a2a
+
+	/// Median fee (real 2025 US$) the size + year model gives at US$100m of assets in FY2025
+	measure 'Benchmark Fee 100m FY2025' = VAR a = CALCULATE ( SUM ( drivers[coef] ), drivers[model] = "M2 size + year", drivers[feature] = "const" ) VAR b = CALCULATE ( SUM ( drivers[coef] ), drivers[model] = "M2 size + year", drivers[feature] = "ln_assets" ) VAR e = CALCULATE ( SUM ( drivers[coef] ), drivers[model] = "M2 size + year", drivers[feature] = "fy2025" ) RETURN EXP ( a + b * LN ( 100000000 ) + e )
+		formatString: #,0
+		displayFolder: Drivers
+		lineageTag: 9b02f2d1-7310-7d3b-f934-9bf8138487bb
+
+	/// Premiums of the full model for the four 0/1 factors
+	measure 'Premium % (M3 chart)' = CALCULATE ( [Premium %], drivers[model] = "M3 full", KEEPFILTERS ( drivers[feature] IN {"is_big4", "ias29_applied", "loss_flag", "opinion_modified"} ) )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Drivers
+		lineageTag: f72129f0-a55b-19fc-6573-db9062316a69
+
+	/// Size coefficient in each model (robustness)
+	measure 'Size Elasticity by Model' = CALCULATE ( [Coefficient], drivers[feature] = "ln_assets", KEEPFILTERS ( drivers[model] IN {"M1 size only", "M2 size + year", "M2 R1 closing-rate fee", "M2 R2 USD/ZWG fees FY2023-25", "M2 R3 high confidence only", "M2 R4 audit-only fee labels", "M3 full"} ) )
+		formatString: 0.000
+		displayFolder: Drivers
+		lineageTag: 3881302f-57d4-cb76-1601-c851dbb4a312
+
+	/// Lower clustered bound of the size coefficient
+	measure 'Elasticity CI Low' = CALCULATE ( SUM ( drivers[ci_low_cluster] ), drivers[feature] = "ln_assets", KEEPFILTERS ( drivers[model] IN {"M1 size only", "M2 size + year", "M2 R1 closing-rate fee", "M2 R2 USD/ZWG fees FY2023-25", "M2 R3 high confidence only", "M2 R4 audit-only fee labels", "M3 full"} ) )
+		formatString: 0.000
+		displayFolder: Drivers
+		lineageTag: 9f695abf-217c-e21a-35d6-07803eb2450d
+
+	/// Upper clustered bound of the size coefficient
+	measure 'Elasticity CI High' = CALCULATE ( SUM ( drivers[ci_high_cluster] ), drivers[feature] = "ln_assets", KEEPFILTERS ( drivers[model] IN {"M1 size only", "M2 size + year", "M2 R1 closing-rate fee", "M2 R2 USD/ZWG fees FY2023-25", "M2 R3 high confidence only", "M2 R4 audit-only fee labels", "M3 full"} ) )
+		formatString: 0.000
+		displayFolder: Drivers
+		lineageTag: 9328aca9-f8ef-17bd-f86a-c22490792202
+
+	/// Average change in ln fee FY2023 to FY2025 on the selected basis
+	measure 'Mean Change ln Fee' = IF ( [Selected Basis] = "Closing rate", AVERAGE ( switchers[d_ln_fee_closing] ), AVERAGE ( switchers[d_ln_fee] ) )
+		formatString: 0.0000
+		displayFolder: Switch
+		lineageTag: 27284551-c3eb-edba-0ca8-965f7cd6e5a6
+
+	/// Average change as a %
+	measure 'Mean Fee Change %' = ( EXP ( [Mean Change ln Fee] ) - 1 ) * 100
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Switch
+		lineageTag: c8af947a-3c90-aecb-b5d4-494ae470f02e
+
+	/// Issuers in the comparison
+	measure Switchers = COUNTROWS ( switchers )
+		formatString: #,0
+		displayFolder: Switch
+		lineageTag: 7e77903a-9c9c-5914-682d-3f457cc0dc6c
+
+	/// All issuer-years of the 49 core issuers
+	measure 'Issuer-Years In Scope' = COUNTROWS ( coverage )
+		formatString: #,0
+		displayFolder: Coverage
+		lineageTag: 8ba33458-24ea-2c38-ca8a-313d7f2b7d3d
+
+	/// Issuer-years with a usable fee
+	measure 'Issuer-Years With Fee' = CALCULATE ( COUNTROWS ( coverage ), coverage[status_label] = "Fee in panel" )
+		formatString: #,0
+		displayFolder: Coverage
+		lineageTag: b160d457-4511-47af-c53c-a2fc1273f61a
+
+	/// Share of issuer-years with a usable fee
+	measure 'Disclosure Coverage %' = DIVIDE ( [Issuer-Years With Fee], [Issuer-Years In Scope] )
+		formatString: 0.0%
+		displayFolder: Coverage
+		lineageTag: 844f16d5-43a8-ee29-43a6-580af056bd80
+
+	/// Expected 11,844,389 (result_fee_summary FY2025)
+	measure 'Tie-out Total Fees FY2025' = CALCULATE ( [Fees Real 2025 USD (by rule)], dim_year[fy] = 2025 )
+		formatString: #,0
+		displayFolder: Tie-out
+		lineageTag: 894f0dc9-693a-78e2-bbbd-11193384d46a
+
+	/// Expected 162,675 (result_fee_summary FY2025)
+	measure 'Tie-out Median Fee FY2025' = CALCULATE ( [Median Fee Real 2025 USD], dim_year[fy] = 2025 )
+		formatString: #,0
+		displayFolder: Tie-out
+		lineageTag: 8de88360-55ec-0b1a-f265-680b9bdddb02
+
+	/// Expected 1,844 (result_findings row 14)
+	measure 'Tie-out Fee Per USD1m FY2025' = CALCULATE ( MEDIANX ( FILTER ( fee_panel, fee_panel[total_assets_status] = "ok" ), DIVIDE ( fee_panel[audit_fee_usd], fee_panel[total_assets_usd] / 1000000 ) ), dim_year[fy] = 2025 )
+		formatString: #,0
+		displayFolder: Tie-out
+		lineageTag: 66f1eac6-2e2c-1228-b8f4-8a6678f5d850
+
+	/// Expected 189
+	measure 'Tie-out Panel Rows' = COUNTROWS ( fee_panel )
+		formatString: #,0
+		displayFolder: Tie-out
+		lineageTag: 224f3f93-9665-f3dd-7b2d-cc044cbdaad9
+
+	/// Expected 580,000 (brief F14)
+	measure 'Tie-out DLTA FY2025 Fee USD' = CALCULATE ( SUM ( fee_panel[audit_fee_usd] ), fee_panel[ticker] = "DLTA.ZW", fee_panel[fy] = 2025 )
+		formatString: #,0
+		displayFolder: Tie-out
+		lineageTag: a4dac5bc-2702-1b37-cf33-8e76469455a3
+
+	/// Expected -41.1 (result_findings row 11)
+	measure 'Tie-out DiD % (from switchers)' = VAR t = CALCULATE ( AVERAGE ( switchers[d_ln_fee] ), switchers[treated] = 1 ) VAR c = CALCULATE ( AVERAGE ( switchers[d_ln_fee] ), switchers[treated] = 0 ) RETURN ( EXP ( t - c ) - 1 ) * 100
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Tie-out
+		lineageTag: 17571cb9-cf1e-3c39-8e1e-20db840d89dd
+
+	/// The value this report computes for each tie-out row
+	measure 'Tie-out Shown' = VAR k = SELECTEDVALUE ( tieout[ord] ) RETURN SWITCH ( k, 1, [Size Elasticity], 2, [R2 Size Only], 3, [Big 4 Premium %], 4, [Forced Switch DiD %], 5, [Tie-out DiD % (from switchers)], 6, [Median Change Same Issuers %], 7, [Tie-out Fee Per USD1m FY2025], 8, [Tie-out Total Fees FY2025], 9, [Tie-out Median Fee FY2025], 10, [Tie-out Panel Rows], 11, [Issuer-Years In Scope], 12, [Tie-out DLTA FY2025 Fee USD], 13, [Benchmark Fee 100m FY2025] )
+		formatString: #,0.###
+		displayFolder: Tie-out
+		lineageTag: 7ffc8d39-8735-cde1-39fb-dab13196a3fc
+
+	/// Expected value from Agent 4's result tables
+	measure 'Tie-out Expected' = SUM ( tieout[expected] )
+		formatString: #,0.###
+		displayFolder: Tie-out
+		lineageTag: e8b63d56-b2f3-2d58-9fda-e801690d4ce5
+
+	/// Shown minus expected
+	measure 'Tie-out Difference' = IF ( ISBLANK ( [Tie-out Shown] ), BLANK (), [Tie-out Shown] - [Tie-out Expected] )
+		formatString: #,0.####
+		displayFolder: Tie-out
+		lineageTag: 2d2a67cf-9602-f3a6-e9d2-385c1444dcf4
+
+	/// Match when the difference is within rounding
+	measure 'Tie-out Result' = IF ( ISBLANK ( [Tie-out Shown] ), BLANK (), IF ( ABS ( [Tie-out Difference] ) <= SUM ( tieout[tolerance] ), "Match", "Check" ) )
+		displayFolder: Tie-out
+		lineageTag: 5c936f81-3271-d190-1c92-51621390db4e
+
+	/// Rows that match
+	measure 'Tie-out Matches' = COUNTROWS ( FILTER ( VALUES ( tieout[ord] ), [Tie-out Result] = "Match" ) )
+		formatString: 0
+		displayFolder: Tie-out
+		lineageTag: 7af16678-e409-42df-7486-55ce7cc8876e
+
+	/// Rows in the tie-out
+	measure 'Tie-out Checks' = COUNTROWS ( tieout )
+		formatString: 0
+		displayFolder: Tie-out
+		lineageTag: 12a4a8a0-6fdb-a3c1-c49d-89e39c0b03dc
+
+	column Value
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 32f84fdd-2b1c-329b-ed6f-e05542251442
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = User
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "Value", 0 )
+
+	annotation PBI_Id = 520fff5fe7efe6c47ba6
+

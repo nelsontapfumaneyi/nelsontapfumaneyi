@@ -1,0 +1,57 @@
+ticker,company,exchange,listing_type,in_core_sample,panel_status,first_listed_fy,status,as_of
+AAU.VX,Ariana Resources PLC,VFEX,AIM primary (Ariana Resources plc),f,not core: AIM primary (Ariana Resources plc),,active,2026-11-18
+AFDS.ZW,African Distillers Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+ARIS.ZW,Ariston Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+ARTD.ZW,Amalgamated Regional Trading (ART) Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+AXIA.VX,Axia Corporation Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+BAT.ZW,British American Tobacco Zimbabwe Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+BIND.VX,Bindura Nickel Corporation Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+CAFCA.ZW,Cafca Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+CBZ.ZW,CBZ Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+CFI.ZW,CFI Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+CMCL.VX,Caledonia Mining Corporation Limited,VFEX,NYSE American/AIM primary,f,not core: NYSE American/AIM primary,,active,2026-11-18
+COTT.ZW,Cottco Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+DLTA.ZW,Delta Corporation Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+DZL.ZW,Dairibord Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+EDGR.VX,Edgars Stores Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+FBC.ZW,FBC Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+FCA.VX,First Capital Bank Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+FIDL.ZW,Fidelity Life Assurance Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+FML.ZW,First Mutual Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+GBH.ZW,General Beltings Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+HCCL.ZW,Hwange Colliery Company Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+HIPO.ZW,Hippo Valley Estates Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+INFR.VX,Econet InfraCo,VFEX,domestic primary,t,excluded: listed on VFEX about 2026-03-31; no listed-issuer reports for FY2021-2025 (decision 2026-11-18),,active,2026-11-18
+INN.VX,Innscor Africa Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+INV.VX,Invictus Energy Limited,VFEX,ASX primary,f,not core: ASX primary,,active,2026-11-18
+KAV.VX,Kavango Resources PLC,VFEX,LSE primary,f,not core: LSE primary,,active,2026-11-18
+MASH.ZW,Mashonaland Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+MEIK.ZW,Meikles Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+MSHL.ZW,Masimba Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+NED.VX,Nedbank Group Zimbabwe Depository Receipt (Issued by Corpserve (Private) Limited),VFEX,Depository receipt (Nedbank Group),f,not core: Depository receipt (Nedbank Group),,active,2026-11-18
+NMBZ.ZW,NMBZ Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+NPKZ.ZW,Nampak Zimbabwe Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+OKZ.ZW,OK Zimbabwe Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+OMU.VX,Old Mutual Limited,VFEX,JSE/LSE primary (Old Mutual Ltd),f,not core: JSE/LSE primary (Old Mutual Ltd),,active,2026-11-18
+PHL.VX,Padenga Holdings Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+PPC.ZW,Pretoria Portland Cement Limited,ZSE,JSE primary (South Africa),f,not core: JSE primary (South Africa),,active,2026-11-18
+PROL.ZW,Proplastics Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+RIOZ.ZW,RioZim Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+RTG.ZW,Rainbow Tourism Group Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+SACL.ZW,Star Africa Corporation Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+SCIL.VX,Seed Co International Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+SEED.ZW,Seed Co Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+SIM.VX,Simbisa Brands Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+TANG.ZW,Tanganda Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+TNCI.ZW,TN CyberTech Investments Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+TSL.VX,TSL Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+TURN.ZW,Turnall Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+UNIF.ZW,Unifreight Africa Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+WILD.ZW,Willdale Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+WPHL.VX,West Properties Holdings Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+ZBFH.ZW,ZB Financial Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+ZECO.ZW,Zeco Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+ZIMP.ZW,Zimbabwe Newspapers (1980) Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+ZIMR.ZW,Zimre Holdings Limited,ZSE,domestic primary,t,core,,active,2026-11-18
+ZIMW.VX,Zimplow Holdings Limited,VFEX,domestic primary,t,core,,active,2026-11-18
+ZSEH.ZW,Zimbabwe Stock Exchange Holdings,ZSE,domestic primary,t,core,2025,active,2026-11-18

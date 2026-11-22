@@ -1,0 +1,8 @@
+event_date,event_type,firm_from,firm_to,client,status
+2019-11-05,reporting_rule,,,all IFRS reporters,verified
+2020-01-17,listing_rule,,,ZSE issuers,verified
+2024-02-16,network_exit,Deloitte,Axcentium,,verified
+2024-05-03,network_exit,PwC,,,verified
+2024-05-23,auditor_switch,PwC,Axcentium,Nampak Zimbabwe,single_source
+2024-10-24,auditor_switch,Deloitte,Axcentium,Zimplats,single_source
+2024-12-31,reporting_rule,,,all entities,verified

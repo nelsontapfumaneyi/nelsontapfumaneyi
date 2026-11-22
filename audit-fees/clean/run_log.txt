@@ -1,0 +1,10 @@
+D3 audit_fee_panel: in=245 out=189 rejected=56 -> clean/audit_fee_panel.csv
+   reject reasons: {'no_report_found': 17, 'fee_not_disclosed': 16, 'pre_listing_year': 4, 'no_report_published': 14, 'excluded_issuer': 5}
+   confidence: {'high': 107, 'medium': 82}
+   review queue: 44 items -> review/review_queue.csv
+D5 fx_monthly: in=82 out=81 rejected=1
+D6 us_cpi_monthly: in=82 out=81 rejected=1
+D1 issuer: in=56 out=56 rejected=0
+D7 audit_market_event: in=7 out=7 rejected=0
+D4 agm_notice: in=152 out=121 rejected=31
+RUN OK 2026-11-19T20:24:31+00:00

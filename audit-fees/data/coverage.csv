@@ -1,0 +1,246 @@
+ticker,company,exchange,fy,panel_status,fy_end,auditor_firm,extraction_confidence,status_label
+AFDS.ZW,African Distillers Limited,ZSE,2021,fee_accepted,2021-03-31,Deloitte,medium,Fee in panel
+AFDS.ZW,African Distillers Limited,ZSE,2022,no_report_found,,,,Report not found
+AFDS.ZW,African Distillers Limited,ZSE,2023,fee_accepted,2023-03-31,,medium,Fee in panel
+AFDS.ZW,African Distillers Limited,ZSE,2024,fee_accepted,2024-03-31,Ernst & Young,medium,Fee in panel
+AFDS.ZW,African Distillers Limited,ZSE,2025,fee_accepted,2025-03-31,Ernst & Young,medium,Fee in panel
+ARIS.ZW,Ariston Holdings Limited,ZSE,2021,fee_accepted,2021-09-30,PwC,medium,Fee in panel
+ARIS.ZW,Ariston Holdings Limited,ZSE,2022,fee_accepted,2022-09-30,PwC,medium,Fee in panel
+ARIS.ZW,Ariston Holdings Limited,ZSE,2023,fee_accepted,2023-09-30,PwC,medium,Fee in panel
+ARIS.ZW,Ariston Holdings Limited,ZSE,2024,fee_accepted,2024-09-30,,medium,Fee in panel
+ARIS.ZW,Ariston Holdings Limited,ZSE,2025,fee_accepted,2025-09-30,,medium,Fee in panel
+ARTD.ZW,Amalgamated Regional Trading (ART) Holdings Limited,ZSE,2021,fee_accepted,2021-09-30,Grant Thornton,high,Fee in panel
+ARTD.ZW,Amalgamated Regional Trading (ART) Holdings Limited,ZSE,2022,fee_accepted,2022-09-30,Grant Thornton,high,Fee in panel
+ARTD.ZW,Amalgamated Regional Trading (ART) Holdings Limited,ZSE,2023,no_report_published,,,,No report published
+ARTD.ZW,Amalgamated Regional Trading (ART) Holdings Limited,ZSE,2024,no_report_published,,,,No report published
+ARTD.ZW,Amalgamated Regional Trading (ART) Holdings Limited,ZSE,2025,no_report_published,,,,No report published
+AXIA.VX,Axia Corporation Limited,VFEX,2021,fee_accepted,2021-06-30,Deloitte,medium,Fee in panel
+AXIA.VX,Axia Corporation Limited,VFEX,2022,fee_accepted,2022-06-30,BDO,medium,Fee in panel
+AXIA.VX,Axia Corporation Limited,VFEX,2023,fee_accepted,2023-06-30,BDO,medium,Fee in panel
+AXIA.VX,Axia Corporation Limited,VFEX,2024,fee_accepted,2024-06-30,BDO,medium,Fee in panel
+AXIA.VX,Axia Corporation Limited,VFEX,2025,fee_accepted,2025-06-30,BDO,medium,Fee in panel
+BAT.ZW,British American Tobacco Zimbabwe Limited,ZSE,2021,fee_accepted,2021-12-31,KPMG,high,Fee in panel
+BAT.ZW,British American Tobacco Zimbabwe Limited,ZSE,2022,fee_accepted,2022-12-31,KPMG,high,Fee in panel
+BAT.ZW,British American Tobacco Zimbabwe Limited,ZSE,2023,fee_accepted,2023-12-31,KPMG,high,Fee in panel
+BAT.ZW,British American Tobacco Zimbabwe Limited,ZSE,2024,fee_accepted,2024-12-31,KPMG,high,Fee in panel
+BAT.ZW,British American Tobacco Zimbabwe Limited,ZSE,2025,fee_accepted,2025-12-31,KPMG,high,Fee in panel
+BIND.VX,Bindura Nickel Corporation Limited,VFEX,2021,fee_accepted,2021-03-31,Ernst & Young,high,Fee in panel
+BIND.VX,Bindura Nickel Corporation Limited,VFEX,2022,fee_accepted,2022-03-31,,high,Fee in panel
+BIND.VX,Bindura Nickel Corporation Limited,VFEX,2023,fee_accepted,2023-03-31,Grant Thornton,high,Fee in panel
+BIND.VX,Bindura Nickel Corporation Limited,VFEX,2024,no_report_published,,,,No report published
+BIND.VX,Bindura Nickel Corporation Limited,VFEX,2025,no_report_published,,,,No report published
+CAFCA.ZW,Cafca Limited,ZSE,2021,fee_accepted,2021-09-30,PwC,high,Fee in panel
+CAFCA.ZW,Cafca Limited,ZSE,2022,fee_accepted,2022-09-30,Grant Thornton,high,Fee in panel
+CAFCA.ZW,Cafca Limited,ZSE,2023,fee_accepted,2023-09-30,Grant Thornton,high,Fee in panel
+CAFCA.ZW,Cafca Limited,ZSE,2024,fee_accepted,2024-09-30,Grant Thornton,medium,Fee in panel
+CAFCA.ZW,Cafca Limited,ZSE,2025,fee_accepted,2025-09-30,Grant Thornton,medium,Fee in panel
+CBZ.ZW,CBZ Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,KPMG,high,Fee in panel
+CBZ.ZW,CBZ Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,KPMG,high,Fee in panel
+CBZ.ZW,CBZ Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,KPMG,high,Fee in panel
+CBZ.ZW,CBZ Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,KPMG,high,Fee in panel
+CBZ.ZW,CBZ Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,KPMG,high,Fee in panel
+CFI.ZW,CFI Holdings Limited,ZSE,2021,fee_accepted,2021-09-30,Baker Tilly,high,Fee in panel
+CFI.ZW,CFI Holdings Limited,ZSE,2022,no_report_found,,,,Report not found
+CFI.ZW,CFI Holdings Limited,ZSE,2023,fee_accepted,2023-09-30,Baker Tilly,high,Fee in panel
+CFI.ZW,CFI Holdings Limited,ZSE,2024,no_report_found,,,,Report not found
+CFI.ZW,CFI Holdings Limited,ZSE,2025,fee_accepted,2025-09-30,Baker Tilly,high,Fee in panel
+COTT.ZW,Cottco Holdings Limited,ZSE,2021,no_report_published,,,,No report published
+COTT.ZW,Cottco Holdings Limited,ZSE,2022,no_report_published,,,,No report published
+COTT.ZW,Cottco Holdings Limited,ZSE,2023,no_report_published,,,,No report published
+COTT.ZW,Cottco Holdings Limited,ZSE,2024,no_report_published,,,,No report published
+COTT.ZW,Cottco Holdings Limited,ZSE,2025,no_report_published,,,,No report published
+DLTA.ZW,Delta Corporation Limited,ZSE,2021,fee_accepted,2021-03-31,,medium,Fee in panel
+DLTA.ZW,Delta Corporation Limited,ZSE,2022,fee_accepted,2022-03-31,Ernst & Young,medium,Fee in panel
+DLTA.ZW,Delta Corporation Limited,ZSE,2023,fee_accepted,2023-03-31,Ernst & Young,medium,Fee in panel
+DLTA.ZW,Delta Corporation Limited,ZSE,2024,fee_accepted,2024-03-31,Ernst & Young,medium,Fee in panel
+DLTA.ZW,Delta Corporation Limited,ZSE,2025,fee_accepted,2025-03-31,Ernst & Young,medium,Fee in panel
+DZL.ZW,Dairibord Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,Deloitte,high,Fee in panel
+DZL.ZW,Dairibord Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,Deloitte,high,Fee in panel
+DZL.ZW,Dairibord Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,Deloitte,high,Fee in panel
+DZL.ZW,Dairibord Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,Axcentium,medium,Fee in panel
+DZL.ZW,Dairibord Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,Axcentium,high,Fee in panel
+EDGR.VX,Edgars Stores Limited,VFEX,2021,no_report_found,,,,Report not found
+EDGR.VX,Edgars Stores Limited,VFEX,2022,fee_not_disclosed,2022-01-09,Deloitte,,Fee not disclosed
+EDGR.VX,Edgars Stores Limited,VFEX,2023,fee_not_disclosed,2023-01-08,Deloitte,,Fee not disclosed
+EDGR.VX,Edgars Stores Limited,VFEX,2024,fee_not_disclosed,2024-01-07,Deloitte,,Fee not disclosed
+EDGR.VX,Edgars Stores Limited,VFEX,2025,fee_not_disclosed,2025-01-05,Axcentium,,Fee not disclosed
+FBC.ZW,FBC Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,KPMG,medium,Fee in panel
+FBC.ZW,FBC Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,KPMG,medium,Fee in panel
+FBC.ZW,FBC Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,KPMG,high,Fee in panel
+FBC.ZW,FBC Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,KPMG,high,Fee in panel
+FBC.ZW,FBC Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,KPMG,high,Fee in panel
+FCA.VX,First Capital Bank Limited,VFEX,2021,fee_accepted,2021-12-31,Deloitte,high,Fee in panel
+FCA.VX,First Capital Bank Limited,VFEX,2022,fee_accepted,2022-12-31,Deloitte,medium,Fee in panel
+FCA.VX,First Capital Bank Limited,VFEX,2023,fee_accepted,2023-12-31,Deloitte,medium,Fee in panel
+FCA.VX,First Capital Bank Limited,VFEX,2024,fee_accepted,2024-12-31,Ernst & Young,medium,Fee in panel
+FCA.VX,First Capital Bank Limited,VFEX,2025,fee_accepted,2025-12-31,Ernst & Young,medium,Fee in panel
+FIDL.ZW,Fidelity Life Assurance Limited,ZSE,2021,fee_accepted,2021-12-31,PwC,high,Fee in panel
+FIDL.ZW,Fidelity Life Assurance Limited,ZSE,2022,fee_accepted,2022-12-31,Grant Thornton,high,Fee in panel
+FIDL.ZW,Fidelity Life Assurance Limited,ZSE,2023,fee_accepted,2023-12-31,Grant Thornton,high,Fee in panel
+FIDL.ZW,Fidelity Life Assurance Limited,ZSE,2024,fee_accepted,2024-12-31,Grant Thornton,high,Fee in panel
+FIDL.ZW,Fidelity Life Assurance Limited,ZSE,2025,fee_accepted,2025-12-31,Grant Thornton,medium,Fee in panel
+FML.ZW,First Mutual Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,Ernst & Young,high,Fee in panel
+FML.ZW,First Mutual Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,Ernst & Young,medium,Fee in panel
+FML.ZW,First Mutual Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,Ernst & Young,high,Fee in panel
+FML.ZW,First Mutual Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,Ernst & Young,high,Fee in panel
+FML.ZW,First Mutual Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,,high,Fee in panel
+GBH.ZW,General Beltings Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,Grant Thornton,medium,Fee in panel
+GBH.ZW,General Beltings Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,Grant Thornton,high,Fee in panel
+GBH.ZW,General Beltings Holdings Limited,ZSE,2023,no_report_found,,,,Report not found
+GBH.ZW,General Beltings Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,Grant Thornton,high,Fee in panel
+GBH.ZW,General Beltings Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,Grant Thornton,high,Fee in panel
+HCCL.ZW,Hwange Colliery Company Limited,ZSE,2021,fee_accepted,2021-12-31,Grant Thornton,high,Fee in panel
+HCCL.ZW,Hwange Colliery Company Limited,ZSE,2022,no_report_published,,,,No report published
+HCCL.ZW,Hwange Colliery Company Limited,ZSE,2023,no_report_published,,,,No report published
+HCCL.ZW,Hwange Colliery Company Limited,ZSE,2024,no_report_published,,,,No report published
+HCCL.ZW,Hwange Colliery Company Limited,ZSE,2025,no_report_published,,,,No report published
+HIPO.ZW,Hippo Valley Estates Limited,ZSE,2021,fee_accepted,2021-03-31,Deloitte,high,Fee in panel
+HIPO.ZW,Hippo Valley Estates Limited,ZSE,2022,fee_accepted,2022-03-31,Ernst & Young,high,Fee in panel
+HIPO.ZW,Hippo Valley Estates Limited,ZSE,2023,fee_accepted,2023-03-31,Ernst & Young,high,Fee in panel
+HIPO.ZW,Hippo Valley Estates Limited,ZSE,2024,fee_accepted,2024-03-31,Ernst & Young,medium,Fee in panel
+HIPO.ZW,Hippo Valley Estates Limited,ZSE,2025,fee_accepted,2025-03-31,Ernst & Young,high,Fee in panel
+INFR.VX,Econet InfraCo,VFEX,2021,excluded_issuer,,,,Excluded
+INFR.VX,Econet InfraCo,VFEX,2022,excluded_issuer,,,,Excluded
+INFR.VX,Econet InfraCo,VFEX,2023,excluded_issuer,,,,Excluded
+INFR.VX,Econet InfraCo,VFEX,2024,excluded_issuer,,,,Excluded
+INFR.VX,Econet InfraCo,VFEX,2025,excluded_issuer,,,,Excluded
+INN.VX,Innscor Africa Limited,VFEX,2021,fee_accepted,2021-06-30,Deloitte,high,Fee in panel
+INN.VX,Innscor Africa Limited,VFEX,2022,fee_accepted,2022-06-30,Deloitte,medium,Fee in panel
+INN.VX,Innscor Africa Limited,VFEX,2023,fee_accepted,2023-06-30,BDO,medium,Fee in panel
+INN.VX,Innscor Africa Limited,VFEX,2024,fee_accepted,2024-06-30,BDO,medium,Fee in panel
+INN.VX,Innscor Africa Limited,VFEX,2025,fee_accepted,2025-06-30,BDO,medium,Fee in panel
+MASH.ZW,Mashonaland Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,Deloitte,medium,Fee in panel
+MASH.ZW,Mashonaland Holdings Limited,ZSE,2022,no_report_found,,,,Report not found
+MASH.ZW,Mashonaland Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,Deloitte,high,Fee in panel
+MASH.ZW,Mashonaland Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,Axcentium,medium,Fee in panel
+MASH.ZW,Mashonaland Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,Axcentium,medium,Fee in panel
+MEIK.ZW,Meikles Limited,ZSE,2021,fee_accepted,2021-03-31,Deloitte,medium,Fee in panel
+MEIK.ZW,Meikles Limited,ZSE,2022,fee_accepted,2022-03-31,Deloitte,medium,Fee in panel
+MEIK.ZW,Meikles Limited,ZSE,2023,fee_accepted,2023-02-28,Ernst & Young,medium,Fee in panel
+MEIK.ZW,Meikles Limited,ZSE,2024,fee_accepted,2024-02-29,Ernst & Young,medium,Fee in panel
+MEIK.ZW,Meikles Limited,ZSE,2025,fee_accepted,2025-02-28,Ernst & Young,medium,Fee in panel
+MSHL.ZW,Masimba Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,Grant Thornton,high,Fee in panel
+MSHL.ZW,Masimba Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,,medium,Fee in panel
+MSHL.ZW,Masimba Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,Grant Thornton,high,Fee in panel
+MSHL.ZW,Masimba Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,Grant Thornton,high,Fee in panel
+MSHL.ZW,Masimba Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,Grant Thornton,high,Fee in panel
+NMBZ.ZW,NMBZ Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,Ernst & Young,medium,Fee in panel
+NMBZ.ZW,NMBZ Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,Ernst & Young,medium,Fee in panel
+NMBZ.ZW,NMBZ Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,Ernst & Young,medium,Fee in panel
+NMBZ.ZW,NMBZ Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,KPMG,medium,Fee in panel
+NMBZ.ZW,NMBZ Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,KPMG,high,Fee in panel
+NPKZ.ZW,Nampak Zimbabwe Limited,ZSE,2021,fee_accepted,2021-09-30,,high,Fee in panel
+NPKZ.ZW,Nampak Zimbabwe Limited,ZSE,2022,no_report_found,,,,Report not found
+NPKZ.ZW,Nampak Zimbabwe Limited,ZSE,2023,fee_accepted,2023-09-30,Deloitte,high,Fee in panel
+NPKZ.ZW,Nampak Zimbabwe Limited,ZSE,2024,no_report_found,,,,Report not found
+NPKZ.ZW,Nampak Zimbabwe Limited,ZSE,2025,fee_accepted,2025-09-30,Axcentium,high,Fee in panel
+OKZ.ZW,OK Zimbabwe Limited,ZSE,2021,fee_accepted,2021-03-31,Deloitte,medium,Fee in panel
+OKZ.ZW,OK Zimbabwe Limited,ZSE,2022,fee_accepted,2022-03-31,Deloitte,high,Fee in panel
+OKZ.ZW,OK Zimbabwe Limited,ZSE,2023,fee_accepted,2023-03-31,KPMG,high,Fee in panel
+OKZ.ZW,OK Zimbabwe Limited,ZSE,2024,fee_accepted,2024-03-31,KPMG,high,Fee in panel
+OKZ.ZW,OK Zimbabwe Limited,ZSE,2025,fee_accepted,2025-03-31,KPMG,high,Fee in panel
+PHL.VX,Padenga Holdings Limited,VFEX,2021,fee_accepted,2021-12-31,Ernst & Young,medium,Fee in panel
+PHL.VX,Padenga Holdings Limited,VFEX,2022,fee_accepted,2022-12-31,KPMG,medium,Fee in panel
+PHL.VX,Padenga Holdings Limited,VFEX,2023,fee_accepted,2023-12-31,KPMG,medium,Fee in panel
+PHL.VX,Padenga Holdings Limited,VFEX,2024,fee_accepted,2024-12-31,KPMG,medium,Fee in panel
+PHL.VX,Padenga Holdings Limited,VFEX,2025,fee_accepted,2025-12-31,KPMG,medium,Fee in panel
+PROL.ZW,Proplastics Limited,ZSE,2021,fee_accepted,2021-12-31,KPMG,high,Fee in panel
+PROL.ZW,Proplastics Limited,ZSE,2022,fee_accepted,2022-12-31,KPMG,high,Fee in panel
+PROL.ZW,Proplastics Limited,ZSE,2023,fee_accepted,2023-12-31,KPMG,high,Fee in panel
+PROL.ZW,Proplastics Limited,ZSE,2024,fee_accepted,2024-12-31,KPMG,high,Fee in panel
+PROL.ZW,Proplastics Limited,ZSE,2025,fee_accepted,2025-12-31,KPMG,high,Fee in panel
+RIOZ.ZW,RioZim Limited,ZSE,2021,fee_accepted,2021-12-31,Ernst & Young,medium,Fee in panel
+RIOZ.ZW,RioZim Limited,ZSE,2022,fee_not_disclosed,2022-12-31,Forvis Mazars,,Fee not disclosed
+RIOZ.ZW,RioZim Limited,ZSE,2023,fee_accepted,2023-12-31,Forvis Mazars,high,Fee in panel
+RIOZ.ZW,RioZim Limited,ZSE,2024,fee_accepted,2024-12-31,Forvis Mazars,medium,Fee in panel
+RIOZ.ZW,RioZim Limited,ZSE,2025,fee_accepted,2025-12-31,Forvis Mazars,medium,Fee in panel
+RTG.ZW,Rainbow Tourism Group Limited,ZSE,2021,fee_accepted,2021-12-31,Grant Thornton,high,Fee in panel
+RTG.ZW,Rainbow Tourism Group Limited,ZSE,2022,fee_accepted,2022-12-31,BDO,high,Fee in panel
+RTG.ZW,Rainbow Tourism Group Limited,ZSE,2023,fee_accepted,2023-12-31,BDO,medium,Fee in panel
+RTG.ZW,Rainbow Tourism Group Limited,ZSE,2024,fee_accepted,2024-12-31,BDO,medium,Fee in panel
+RTG.ZW,Rainbow Tourism Group Limited,ZSE,2025,fee_accepted,2025-12-31,BDO,medium,Fee in panel
+SACL.ZW,Star Africa Corporation Limited,ZSE,2021,fee_accepted,2021-03-31,Ernst & Young,high,Fee in panel
+SACL.ZW,Star Africa Corporation Limited,ZSE,2022,fee_accepted,2022-03-31,PwC,high,Fee in panel
+SACL.ZW,Star Africa Corporation Limited,ZSE,2023,fee_accepted,2023-03-31,PwC,high,Fee in panel
+SACL.ZW,Star Africa Corporation Limited,ZSE,2024,fee_accepted,2024-03-31,Grant Thornton,medium,Fee in panel
+SACL.ZW,Star Africa Corporation Limited,ZSE,2025,fee_accepted,2025-03-31,Grant Thornton,high,Fee in panel
+SCIL.VX,Seed Co International Limited,VFEX,2021,fee_accepted,2021-03-31,,high,Fee in panel
+SCIL.VX,Seed Co International Limited,VFEX,2022,fee_accepted,2022-03-31,,medium,Fee in panel
+SCIL.VX,Seed Co International Limited,VFEX,2023,fee_accepted,2023-03-31,Ernst & Young,medium,Fee in panel
+SCIL.VX,Seed Co International Limited,VFEX,2024,fee_accepted,2024-03-31,,medium,Fee in panel
+SCIL.VX,Seed Co International Limited,VFEX,2025,fee_accepted,2025-03-31,,medium,Fee in panel
+SEED.ZW,Seed Co Limited,ZSE,2021,fee_accepted,2021-03-31,,high,Fee in panel
+SEED.ZW,Seed Co Limited,ZSE,2022,fee_accepted,2022-03-31,,high,Fee in panel
+SEED.ZW,Seed Co Limited,ZSE,2023,fee_accepted,2023-03-31,KPMG,high,Fee in panel
+SEED.ZW,Seed Co Limited,ZSE,2024,fee_accepted,2024-03-31,,high,Fee in panel
+SEED.ZW,Seed Co Limited,ZSE,2025,fee_accepted,2025-03-31,,high,Fee in panel
+SIM.VX,Simbisa Brands Limited,VFEX,2021,fee_accepted,2021-06-30,Ernst & Young,medium,Fee in panel
+SIM.VX,Simbisa Brands Limited,VFEX,2022,fee_accepted,2022-06-30,Ernst & Young,high,Fee in panel
+SIM.VX,Simbisa Brands Limited,VFEX,2023,fee_accepted,2023-06-30,Ernst & Young,medium,Fee in panel
+SIM.VX,Simbisa Brands Limited,VFEX,2024,fee_accepted,2024-06-30,BDO,medium,Fee in panel
+SIM.VX,Simbisa Brands Limited,VFEX,2025,fee_accepted,2025-06-30,BDO,medium,Fee in panel
+TANG.ZW,Tanganda Limited,ZSE,2021,no_report_found,,,,Report not found
+TANG.ZW,Tanganda Limited,ZSE,2022,fee_accepted,2022-09-30,Deloitte,medium,Fee in panel
+TANG.ZW,Tanganda Limited,ZSE,2023,fee_accepted,2023-09-30,Deloitte,medium,Fee in panel
+TANG.ZW,Tanganda Limited,ZSE,2024,fee_accepted,2024-09-30,Axcentium,high,Fee in panel
+TANG.ZW,Tanganda Limited,ZSE,2025,fee_accepted,2025-09-30,BDO,high,Fee in panel
+TNCI.ZW,TN CyberTech Investments Holdings Limited,ZSE,2021,fee_accepted,2021-02-28,Deloitte,high,Fee in panel
+TNCI.ZW,TN CyberTech Investments Holdings Limited,ZSE,2022,fee_accepted,2022-02-28,Deloitte,medium,Fee in panel
+TNCI.ZW,TN CyberTech Investments Holdings Limited,ZSE,2023,fee_accepted,2023-02-28,BDO,high,Fee in panel
+TNCI.ZW,TN CyberTech Investments Holdings Limited,ZSE,2024,fee_accepted,2024-02-29,BDO,high,Fee in panel
+TNCI.ZW,TN CyberTech Investments Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,BDO,medium,Fee in panel
+TSL.VX,TSL Limited,VFEX,2021,fee_accepted,2021-10-31,,high,Fee in panel
+TSL.VX,TSL Limited,VFEX,2022,fee_not_disclosed,2022-10-31,PwC,,Fee not disclosed
+TSL.VX,TSL Limited,VFEX,2023,fee_accepted,2023-10-31,Grant Thornton,high,Fee in panel
+TSL.VX,TSL Limited,VFEX,2024,fee_accepted,2024-10-31,Grant Thornton,high,Fee in panel
+TSL.VX,TSL Limited,VFEX,2025,fee_accepted,2025-10-31,Grant Thornton,high,Fee in panel
+TURN.ZW,Turnall Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,Deloitte,high,Fee in panel
+TURN.ZW,Turnall Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,Deloitte,high,Fee in panel
+TURN.ZW,Turnall Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,Deloitte,medium,Fee in panel
+TURN.ZW,Turnall Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,,high,Fee in panel
+TURN.ZW,Turnall Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,,high,Fee in panel
+UNIF.ZW,Unifreight Africa Limited,ZSE,2021,fee_accepted,2021-12-31,Ernst & Young,high,Fee in panel
+UNIF.ZW,Unifreight Africa Limited,ZSE,2022,fee_not_disclosed,2022-12-31,Grant Thornton,,Fee not disclosed
+UNIF.ZW,Unifreight Africa Limited,ZSE,2023,fee_accepted,2023-12-31,Grant Thornton,high,Fee in panel
+UNIF.ZW,Unifreight Africa Limited,ZSE,2024,fee_accepted,2024-12-31,Grant Thornton,medium,Fee in panel
+UNIF.ZW,Unifreight Africa Limited,ZSE,2025,fee_accepted,2025-12-31,Grant Thornton,medium,Fee in panel
+WILD.ZW,Willdale Limited,ZSE,2021,fee_accepted,2021-09-30,BDO,high,Fee in panel
+WILD.ZW,Willdale Limited,ZSE,2022,fee_not_disclosed,2022-09-30,BDO,,Fee not disclosed
+WILD.ZW,Willdale Limited,ZSE,2023,fee_accepted,2023-09-30,BDO,high,Fee in panel
+WILD.ZW,Willdale Limited,ZSE,2024,fee_accepted,2024-09-30,BDO,high,Fee in panel
+WILD.ZW,Willdale Limited,ZSE,2025,fee_accepted,2025-09-30,BDO,high,Fee in panel
+WPHL.VX,West Properties Holdings Limited,VFEX,2021,no_report_found,,,,Report not found
+WPHL.VX,West Properties Holdings Limited,VFEX,2022,no_report_found,,,,Report not found
+WPHL.VX,West Properties Holdings Limited,VFEX,2023,no_report_found,,,,Report not found
+WPHL.VX,West Properties Holdings Limited,VFEX,2024,no_report_found,,,,Report not found
+WPHL.VX,West Properties Holdings Limited,VFEX,2025,fee_accepted,2025-12-31,,medium,Fee in panel
+ZBFH.ZW,ZB Financial Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,KPMG,high,Fee in panel
+ZBFH.ZW,ZB Financial Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,,high,Fee in panel
+ZBFH.ZW,ZB Financial Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,,high,Fee in panel
+ZBFH.ZW,ZB Financial Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,,high,Fee in panel
+ZBFH.ZW,ZB Financial Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,Ernst & Young,high,Fee in panel
+ZECO.ZW,Zeco Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,MGI,medium,Fee in panel
+ZECO.ZW,Zeco Holdings Limited,ZSE,2022,no_report_found,,,,Report not found
+ZECO.ZW,Zeco Holdings Limited,ZSE,2023,no_report_found,,,,Report not found
+ZECO.ZW,Zeco Holdings Limited,ZSE,2024,no_report_found,,,,Report not found
+ZECO.ZW,Zeco Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,MGI,medium,Fee in panel
+ZIMP.ZW,Zimbabwe Newspapers (1980) Limited,ZSE,2021,no_report_found,,,,Report not found
+ZIMP.ZW,Zimbabwe Newspapers (1980) Limited,ZSE,2022,fee_not_disclosed,2022-12-31,Baker Tilly,,Fee not disclosed
+ZIMP.ZW,Zimbabwe Newspapers (1980) Limited,ZSE,2023,fee_not_disclosed,2023-12-31,Baker Tilly,,Fee not disclosed
+ZIMP.ZW,Zimbabwe Newspapers (1980) Limited,ZSE,2024,fee_not_disclosed,2024-12-31,Baker Tilly,,Fee not disclosed
+ZIMP.ZW,Zimbabwe Newspapers (1980) Limited,ZSE,2025,fee_accepted,2025-12-31,Grant Thornton,high,Fee in panel
+ZIMR.ZW,Zimre Holdings Limited,ZSE,2021,fee_accepted,2021-12-31,Grant Thornton,high,Fee in panel
+ZIMR.ZW,Zimre Holdings Limited,ZSE,2022,fee_accepted,2022-12-31,Grant Thornton,high,Fee in panel
+ZIMR.ZW,Zimre Holdings Limited,ZSE,2023,fee_accepted,2023-12-31,Grant Thornton,medium,Fee in panel
+ZIMR.ZW,Zimre Holdings Limited,ZSE,2024,fee_accepted,2024-12-31,Grant Thornton,high,Fee in panel
+ZIMR.ZW,Zimre Holdings Limited,ZSE,2025,fee_accepted,2025-12-31,Grant Thornton,high,Fee in panel
+ZIMW.VX,Zimplow Holdings Limited,VFEX,2021,fee_not_disclosed,2021-12-31,Ernst & Young,,Fee not disclosed
+ZIMW.VX,Zimplow Holdings Limited,VFEX,2022,fee_not_disclosed,2022-12-31,Ernst & Young,,Fee not disclosed
+ZIMW.VX,Zimplow Holdings Limited,VFEX,2023,fee_not_disclosed,2023-12-31,Grant Thornton,,Fee not disclosed
+ZIMW.VX,Zimplow Holdings Limited,VFEX,2024,fee_not_disclosed,2024-12-31,Grant Thornton,,Fee not disclosed
+ZIMW.VX,Zimplow Holdings Limited,VFEX,2025,fee_not_disclosed,2025-12-31,Grant Thornton,,Fee not disclosed
+ZSEH.ZW,Zimbabwe Stock Exchange Holdings,ZSE,2021,pre_listing_year,,,,Before listing
+ZSEH.ZW,Zimbabwe Stock Exchange Holdings,ZSE,2022,pre_listing_year,,,,Before listing
+ZSEH.ZW,Zimbabwe Stock Exchange Holdings,ZSE,2023,pre_listing_year,,,,Before listing
+ZSEH.ZW,Zimbabwe Stock Exchange Holdings,ZSE,2024,pre_listing_year,,,,Before listing
+ZSEH.ZW,Zimbabwe Stock Exchange Holdings,ZSE,2025,fee_accepted,2025-12-31,BDO,medium,Fee in panel

@@ -1,0 +1,8 @@
+event_date,event_type,firm_from,firm_to,client,detail,source_url,status,source_id,source_file,loaded_at
+2019-11-05,reporting_rule,,,all IFRS reporters,PAAB 01/2019: IAS 29 for periods ended on/after 2019-07-01,https://www.irba.co.za/upload/report_files/62-PAAB-Pronouncement-on-the-application-of-IAS-29.pdf,verified,D7,D7_audit_market_events.csv,2026-11-19T20:24:31+00:00
+2020-01-17,listing_rule,,,ZSE issuers,PN3: partner rotation 5y; firm rotation 10y; AGM notice states years served,https://www.zse.co.zw/wp-content/uploads/2020/01/PN-3-Tenure-of-Auditors.pdf,verified,D7,D7_audit_market_events.csv,2026-11-19T20:24:31+00:00
+2024-02-16,network_exit,Deloitte,Axcentium,,Deloitte Zimbabwe MBO announced; exit by 2024-10-31,https://businessreport.co.za/economy/2024-02-16-audit-tax-advisory-firm-deloitte-exits-zimbabwe,verified,D7,D7_audit_market_events.csv,2026-11-19T20:24:31+00:00
+2024-05-03,network_exit,PwC,,,PwC Zimbabwe exit before end-2024,https://businesstimes.co.zw/pwc-exit-zimbabwe/,verified,D7,D7_audit_market_events.csv,2026-11-19T20:24:31+00:00
+2024-05-23,auditor_switch,PwC,Axcentium,Nampak Zimbabwe,EGM to replace PwC (proposed; outcome to confirm),https://businesstimes.co.zw/pwc-exit-zimbabwe/,single_source,D7,D7_audit_market_events.csv,2026-11-19T20:24:31+00:00
+2024-10-24,auditor_switch,Deloitte,Axcentium,Zimplats,AGM appointment of Axcentium,https://miningzimbabwe.com/?p=24201,single_source,D7,D7_audit_market_events.csv,2026-11-19T20:24:31+00:00
+2024-12-31,reporting_rule,,,all entities,ZWG presentation currency for periods ending on/after 2024-12-31 (PAAB technical paper; SECZIM),https://www.heraldonline.co.zw/zig-becomes-mandatory-reporting-currency/,verified,D7,D7_audit_market_events.csv,2026-11-19T20:24:31+00:00

@@ -6,6 +6,8 @@
 
 **Explore:** [Full research report](docs/research-report.md) · [Interactive story on Tableau Public](https://public.tableau.com/app/profile/nelson.mwerenga7376/viz/DoesholdingZimbabwesZiGpay/DoesholdingZiGpay) · [Power BI report pages](#power-bi-report) · [Code and SQL](#what-is-in-this-repository) · [Business Requirements Document](docs/BRD.md)
 
+**Second project, 21 Nov 2026: [What drives audit fees on the ZSE and VFEX? (FY2021–FY2025)](audit-fees/README.md).** Size drives what listed companies pay their auditors, but less than proportionally (elasticity 0.647). [Interactive story on Tableau Public](https://public.tableau.com/app/profile/nelson.mwerenga7376/viz/WhatdrivesauditfeesontheZSEandVFEXFY2021-FY2025/WhatdrivesauditfeesontheZSEandVFEX)
+
 **The question:** if a Zimbabwean treasurer or pension fund keeps money in ZiG, Zimbabwe's gold-backed currency, rather than in US dollars, do they come out ahead once inflation and exchange-rate moves are counted?
 
 **Why it matters:** on 12 November 2026 the central bank (RBZ) said it wants to build a short-term ZiG "yield curve", meaning a set of interest rates for different terms, so that people save in ZiG and not only spend it. Savers will do that only if ZiG earns more than US dollars. This project measures whether it has.
@@ -63,6 +65,7 @@ Open `ZiG Returns.pbip` in Power BI Desktop to explore it (see Reproduce, step 6
 | `sql/` | PostgreSQL 18 schema (temporal keys, constraints), load scripts, 34 validation checks and 6 negative tests, analysis extract |
 | `scripts/` | Python: fetch the source files, clean them, run the analysis, prepare the BI data, generate the Power BI and Tableau files, and polish the Tableau workbook (`polish_twb.py`) |
 | `docs/` | The research report (with its charts in `docs/img/`), the research brief, one hand-off pack per pipeline stage, and the BRD |
+| `audit-fees/` | Second project: determinants of external audit fees on the ZSE and VFEX, FY2021–FY2025, with its own data, SQL, scripts, Power BI project, Tableau workbook and documents ([README](audit-fees/README.md)) |
 
 ## Method
 

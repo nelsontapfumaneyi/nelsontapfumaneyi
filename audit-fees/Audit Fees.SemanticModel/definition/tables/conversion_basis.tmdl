@@ -1,0 +1,27 @@
+table conversion_basis
+	lineageTag: 3c2a628e-5b53-81df-b696-d7edf6723722
+
+	column basis
+		dataType: string
+		lineageTag: 5e92807e-6260-ebaf-deff-9c79b294aa98
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [basis]
+		sortByColumn: order
+
+		annotation SummarizationSetBy = User
+
+	column order
+		dataType: int64
+		formatString: 0
+		lineageTag: 6b1c0833-7a91-a39a-0803-cf7f545bbbee
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [order]
+
+		annotation SummarizationSetBy = User
+
+	partition conversion_basis = calculated
+		mode: import
+		source = DATATABLE ( "basis", STRING, "order", INTEGER, { { "By rule", 1 }, { "Closing rate", 2 } } )
+

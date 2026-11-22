@@ -1,0 +1,90 @@
+table switchers
+	lineageTag: 45e38760-3096-0f9a-ea1d-f9277027049e
+
+	column ticker
+		dataType: string
+		lineageTag: 1ed59ca9-2f9d-ed52-3d20-fca42bffed90
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column auditor_fy2023
+		dataType: string
+		lineageTag: 77a3d2ec-0b98-af4b-f99c-f52ea8196517
+		summarizeBy: none
+		sourceColumn: auditor_fy2023
+
+		annotation SummarizationSetBy = User
+
+	column auditor_fy2025
+		dataType: string
+		lineageTag: 5671a7a3-f185-d6e6-86c3-367447c7fe80
+		summarizeBy: none
+		sourceColumn: auditor_fy2025
+
+		annotation SummarizationSetBy = User
+
+	column fee_ccy_fy2023
+		dataType: string
+		lineageTag: 64fbac59-7849-dc1a-dc73-19268b48a723
+		summarizeBy: none
+		sourceColumn: fee_ccy_fy2023
+
+		annotation SummarizationSetBy = User
+
+	column fee_ccy_fy2025
+		dataType: string
+		lineageTag: 0d7569ee-fcbb-9e48-4cb9-1e0a1223dc2b
+		summarizeBy: none
+		sourceColumn: fee_ccy_fy2025
+
+		annotation SummarizationSetBy = User
+
+	column d_ln_fee
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 7b39f3a0-5049-2ce7-4267-67c649fafecd
+		summarizeBy: none
+		sourceColumn: d_ln_fee
+
+		annotation SummarizationSetBy = User
+
+	column d_ln_fee_closing
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 749e8448-a5b8-577b-23ca-2b67e39920d0
+		summarizeBy: none
+		sourceColumn: d_ln_fee_closing
+
+		annotation SummarizationSetBy = User
+
+	column treated
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b48a7f0-dd53-b024-c2ea-8bd8c139097b
+		summarizeBy: none
+		sourceColumn: treated
+
+		annotation SummarizationSetBy = User
+
+	column group
+		dataType: string
+		lineageTag: 139937f2-e6bf-1f48-9e44-ebf8a03c2d7f
+		summarizeBy: none
+		sourceColumn: group
+
+		annotation SummarizationSetBy = User
+
+	partition switchers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "switchers.csv"),[Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"ticker", type text}, {"auditor_fy2023", type text}, {"auditor_fy2025", type text}, {"fee_ccy_fy2023", type text}, {"fee_ccy_fy2025", type text}, {"d_ln_fee", type number}, {"d_ln_fee_closing", type number}, {"treated", Int64.Type}, {"group", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
